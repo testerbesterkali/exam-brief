@@ -1,0 +1,38 @@
+name: Daily brief
+on:
+  schedule:
+    - cron: "0 1 * * *"   # 06:30 IST
+  workflow_dispatch:
+  push:
+    branches: [main]
+    paths-ignore: ["public/data/**"]
+
+permissions:
+  contents: write
+  pages: write
+  id-token: write
+
+concurrency: { group: pages, cancel-in-progress: false }
+
+jobs:
+  build:
+    runs-on: ubuntu-latest
+    environment: { name: github-pages, url: "${{ steps.deploy.outputs.page_url }}" }
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with: { python-version: "3.12" }
+      - run: python tests/test_daily.py
+      - run: python scripts/daily.py
+        env:
+          ANTHROPIC_API_KEY: ${{ secrets.ANTHROPIC_API_KEY }}
+      # Committing the day's data keeps the repo active, so GitHub doesn't pause the schedule after 60 days.
+      - run: |
+          git config user.name "exam-brief-bot"
+          git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+          git add public/data/news.json
+          git diff --cached --quiet || { git commit -m "Brief for $(TZ=Asia/Kolkata date +%F)" && git push; }
+      - uses: actions/upload-pages-artifact@v3
+        with: { path: public }
+      - id: deploy
+        uses: actions/deploy-pages@v4
