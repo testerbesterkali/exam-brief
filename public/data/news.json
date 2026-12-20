@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-20T19:43:09.200682+05:30",
+ "updated": "2026-12-20T19:47:36.791000+05:30",
  "items": [
   {
    "source": "The Hindu",
@@ -7,7 +7,7 @@
    "link": "https://www.thehindu.com/news/national/telangana/telangana-completes-6630-km-of-rural-roads-under-employment-guarantee-schemes-in-three-years/article71838170.ece",
    "when": "2026-12-20T19:21:54+05:30",
    "desc": "\u20b92,984.44 crore spent on 1.21 lakh road connectivity works; water conservation and irrigation account for 38% of the total expenditure on rural development works",
-   "score": 163.8,
+   "score": 163.7,
    "topics": [
     "schemes",
     "social",
@@ -27,7 +27,7 @@
    "link": "https://economictimes.indiatimes.com/industry/banking/finance/banking/rs-92-crore-cyber-fraud-at-bank-of-maharashtra-bcci-and-maharashtra-government-accounts-targeted/articleshow/136888086.cms",
    "when": "2026-12-20T07:02:46+05:30",
    "desc": "Pune Police formed a 200-member team to investigate an alleged Rs 92-crore bank fraud case. The breach allegedly occurred December 14\u201317, targeting accounts linked to BCCI and Maharashtra\u2019s roads scheme. Fraudsters allegedly transferred Rs 3.5 crore from BCCI and nearly Rs 88 crore from the scheme account. Pune Cyber Crime Cell registered a case, while specialists worked to identify suspects and trace transactions.",
-   "score": 110.8,
+   "score": 110.7,
    "topics": [
     "schemes",
     "digital"
@@ -48,7 +48,7 @@
    "link": "https://www.livemint.com/economy/budget-2027-mohandas-pai-says-75-of-indian-jobs-pay-below-rs-25-000-urges-fm-to-focus-on-employment-11797770232894.html",
    "when": "2026-12-20T18:19:21+05:30",
    "desc": "TV Mohandas Pai says India\u2019s Union Budget should prioritize job creation, higher minimum wages in major cities and investment in Uttar Pradesh and Bihar. He also called for incentives to create jobs in the country\u2019s poorest districts, citing a growing workforce and regional employment disparities.",
-   "score": 98.6,
+   "score": 98.5,
    "topics": [
     "budget",
     "social"
@@ -69,7 +69,7 @@
    "link": "https://www.thehindubusinessline.com/economy/gst-driven-auto-demand-losing-steam-mpc-member-flags-slowdown/article71837875.ece",
    "when": "2026-12-20T18:50:21+05:30",
    "desc": "Higher EMIs, price hikes and rural distress could weigh on vehicle sales into February",
-   "score": 93.4,
+   "score": 93.3,
    "topics": [
     "budget",
     "policy"
@@ -87,7 +87,7 @@
    "link": "https://www.thehindu.com/news/cities/chennai/chennai-records-third-highest-number-of-road-accidents-in-india/article71835499.ece",
    "when": "2026-12-20T19:28:09+05:30",
    "desc": "According to a report released by the Ministry of Road Transport and Highways, in 2025, Chennai recorded 503 deaths due to accidents on its roads. Though a small reduction from last year, this number places the city in the number three slot on the list of metros recording alarming road accident statistics",
-   "score": 92.1,
+   "score": 92.0,
    "topics": [
     "reports"
    ],
@@ -143,7 +143,7 @@
    "link": "https://economictimes.indiatimes.com/news/economy/policy/eighth-pay-commission-may-raise-government-salary-pension-bill-by-up-to-1-of-gdp-morgan-stanley/articleshow/136868833.cms",
    "when": "2026-12-19T10:15:19+05:30",
    "desc": "Morgan Stanley expects pay revisions to increase central wages and pensions, mainly through arrears. Panel recommendations for 4.85 million employees and 6.87 million pensioners are due in 2027. The report estimates a 10 to 20 per cent rise in the combined bill. The government may offset deficit pressures through tax revenues and spending adjustments during implementation. Urban consumption may benefit, but the report expects limited effects on overall economic growth.",
-   "score": 73.5,
+   "score": 73.4,
    "topics": [
     "budget",
     "prices"
@@ -162,7 +162,7 @@
    "link": "https://www.thehindubusinessline.com/money-and-banking/rbi-likely-to-hold-rates-steady-until-union-budget-shift-stance-to-neutral-sbi-research/article71834444.ece",
    "when": "2026-12-19T13:41:20+05:30",
    "desc": "SBI Research projects India\u2019s real GDP growth at 7.7% and nominal GDP growth at 12% for FY27",
-   "score": 72.9,
+   "score": 72.8,
    "topics": [
     "budget",
     "prices"
@@ -183,7 +183,7 @@
    "link": "https://www.thehindubusinessline.com/money-and-banking/sbis-10000-crore-infrastructure-bonds-get-aaa-rating-from-icra-care/article71835378.ece",
    "when": "2026-12-19T19:38:06+05:30",
    "desc": "The agencies cited SBI\u2019s sovereign ownership, dominant banking position, strong deposits, capital buffers and improving asset quality in their assessments",
-   "score": 72.7,
+   "score": 72.6,
    "topics": [
     "markets"
    ],
@@ -191,6 +191,24 @@
    "bullets": [
     "The agencies cited SBI\u2019s sovereign ownership, dominant banking position, strong deposits, capital buffers and improving asset quality in their assessments 0 ?",
     "'text-green' : 'text-red') + '\">'; htmlElements += (tickerData[i].Pricediff > 0 ?"
+   ],
+   "angle": ""
+  },
+  {
+   "source": "The Hindu",
+   "title": "No loss to BCCI after Bank of Maharashtra cyberattack: Saikia",
+   "link": "https://www.thehindu.com/news/national/no-loss-to-bcci-after-bank-of-maharashtra-cyberattack-saikia/article71838337.ece",
+   "when": "2026-12-20T19:43:34+05:30",
+   "desc": "The bank reversed the entire \u20b93.92 crore debited from the board's account during the incident, says BCCI secretary",
+   "score": 71.5,
+   "topics": [
+    "digital"
+   ],
+   "also": [],
+   "bullets": [
+    "The bank reversed the entire \u20b93.92 crore debited from the board's account during the incident, says BCCI secretary Science For All The weekly newsletter from science writers takes the jargon out of science and puts the fun in!",
+    "\"The BCCI is aware of the recent cyberattack on Bank of Maharashtra and wishes to clarify that the board\u2019s funds are fully secure.",
+    "Bank of Maharashtra has reversed the entire amount of \u20b93.92 crore debited from the BCCI\u2019s account during the incident."
    ],
    "angle": ""
   },
@@ -271,7 +289,7 @@
    "link": "https://www.thehindu.com/business/Economy/bank-union-opposes-bill-to-raise-limit-of-fdi-in-psu-banks-threatens-strike/article71835513.ece",
    "when": "2026-12-19T22:16:48+05:30",
    "desc": "UFBU said the government\u2019s vision of \u2018Viksit Bharat\u2019 is aimed at ensuring a developed and prosperous India, but the proposed move to privatise banks would reverse the process initiated through bank nationalisation",
-   "score": 65.7,
+   "score": 65.6,
    "topics": [
     "banking",
     "external"
@@ -280,7 +298,9 @@
     "Economic Times"
    ],
    "bullets": [
-    "UFBU said the government\u2019s vision of \u2018Viksit Bharat\u2019 is aimed at ensuring a developed and prosperous India, but the proposed move to privatise banks would reverse the process initiated through bank nationalisation"
+    "United Forum of Bank Unions (UFBU) has opposed the proposed Banking Corporate Governance Reforms Bill, 2026, alleging it could pave the way for privatisation of banks and go against the interests of the people.",
+    "The Bill seeks to raise the FDI limit to 49% in public sector banks from the existing 20%, among others.",
+    "In a statement, UFBU said the government's vision of 'Viksit Bharat' is aimed at ensuring a developed and prosperous India, but the proposed move to privatise banks would reverse the process initiated through bank nationalisation."
    ],
    "angle": ""
   },
@@ -309,7 +329,7 @@
    "link": "https://www.thehindu.com/business/Economy/india-to-allow-15-eu-bank-branches-over-four-years-under-fta/article71832614.ece",
    "when": "2026-12-19T10:16:54+05:30",
    "desc": "In return, Indian payment firms can enter Europe, building on India's strength in UPI",
-   "score": 62.7,
+   "score": 62.6,
    "topics": [
     "banking",
     "trade"
@@ -328,7 +348,7 @@
    "link": "https://www.thehindubusinessline.com/money-and-banking/govts-proposed-move-to-up-fdi-limit-in-public-sector-banks-may-seeforeignentities-taking-over-them-in-phases-aiboa/article71834597.ece",
    "when": "2026-12-19T14:56:39+05:30",
    "desc": "Nagarajan says the government should rescind the proposed move to \u201cforeignise\u201d the financial institutions in phases; National assets such as public sector banks need to be protected",
-   "score": 61.8,
+   "score": 61.7,
    "topics": [
     "banking",
     "external"
@@ -347,7 +367,7 @@
    "link": "https://www.thehindubusinessline.com/money-and-banking/psbs-profit-set-to-top-2-lakh-crore-in-fy27-on-record-earnings-cleaner-balance-sheets/article71837635.ece",
    "when": "2026-12-20T13:03:53+05:30",
    "desc": "The 12 public sector banks posted a combined net profit of \u20b91.10 lakh crore in the first half of FY27, up 17% from \u20b993,700 crore in the corresponding period a year earlier",
-   "score": 61.2,
+   "score": 61.1,
    "topics": [
     "banking"
    ],
@@ -365,7 +385,7 @@
    "link": "https://www.thehindubusinessline.com/money-and-banking/bank-of-maharashtra-reports-cybersecurity-incident-says-operations-unlikely-to-be-affected/article71835054.ece",
    "when": "2026-12-19T17:52:45+05:30",
    "desc": "The lender has initiated remedial measures and a detailed assessment, while several Indian banks have reported cybersecurity-related incidents in recent months",
-   "score": 58.7,
+   "score": 58.6,
    "topics": [
     "digital"
    ],
@@ -382,7 +402,7 @@
    "link": "https://www.thehindubusinessline.com/money-and-banking/kotak-mahindra-bank-plans-to-raise-up-to-50000-crore-in-fy28/article71835622.ece",
    "when": "2026-12-19T20:07:50+05:30",
    "desc": "The proposal covers unsecured non-convertible debentures, bonds or other debt securities, to be issued privately in one or more tranches",
-   "score": 58.4,
+   "score": 58.3,
    "topics": [
     "markets"
    ],
@@ -486,24 +506,6 @@
    "angle": ""
   },
   {
-   "source": "RBI",
-   "title": "Minutes of the Monetary Policy Committee Meeting, December 2 to 4, 2026",
-   "link": "https://www.rbi.org.in/scripts/BS_PressReleaseDisplay.aspx?prid=64220",
-   "when": "2026-12-18T17:00:00+05:30",
-   "desc": "[Under Section 45ZL of the Reserve Bank of India Act, 1934] The sixty fourth meeting of the Monetary Policy Committee (MPC), constituted under Section 45ZB of the Reserve Bank of India Act, 1934, was held during December 2 to 4, 2026. 2. The meeting was chaired by Shri Sanjay Malhotra, Governor and was attended by all the members \u2013 Dr. Nagesh Kumar, Director and Chief Executive, Institute for Studies in Industrial Development, New Delhi; Shri Saugata Bhattacharya, Economist, Mumbai; Professor Ram Singh, Director, Delhi School of Economics, Delhi; Dr. Poonam Gupta, Deputy Governor in charge of monetary policy and Shri Indranil Bhattacharyya, Executive Director (the officer of the Reserve Bank nominated by the Central Board under Section 45ZB(2)(c) of the Reserve Bank of India Act, 1934). 3. According to Section 45ZL of the Reserve Bank of India Act, 1934, the Reserve Bank shall publish, o",
-   "score": 50.1,
-   "topics": [
-    "policy"
-   ],
-   "also": [],
-   "bullets": [
-    "[Under Section 45ZL of the Reserve Bank of India Act, 1934] The sixty fourth meeting of the Monetary Policy Committee (MPC), constituted under Section 45ZB of the Reserve Bank of India Act, 1934, was held during December 2 to 4, 2026.",
-    "Poonam Gupta, Deputy Governor in charge of monetary policy and Shri Indranil Bhattacharyya, Executive Director (the officer of the Reserve Bank nominated by the Central Board under Section 45ZB(2)(c) of the Reserve Bank of India Act, 1934).",
-    "The Monetary Policy Committee (MPC) held its 64th meeting from December 2 to 4, 2026, under the chairmanship of Shri Sanjay Malhotra, Governor, Reserve Bank of India."
-   ],
-   "angle": ""
-  },
-  {
    "source": "Mint",
    "title": "Apples, soya oil and animal feed: India offers tariff cuts on US farm products it already imports. What does it mean?",
    "link": "https://www.livemint.com/economy/apples-soya-oil-and-animal-feed-india-offers-tariff-cuts-on-us-farm-products-it-already-imports-what-does-it-mean-11797693505828.html",
@@ -527,7 +529,7 @@
    "link": "https://www.thehindubusinessline.com/money-and-banking/kotak-mahindra-bank-gets-rbi-nod-for-up-to-999-indusind-bank-stake-acquisition/article71834024.ece",
    "when": "2026-12-19T09:53:56+05:30",
    "desc": "RBI stipulates that Kotak Mahindra Bank must acquire a major shareholding within one year from the date of its approval, failing which the permission will stand cancelled",
-   "score": 49.1,
+   "score": 49.0,
    "topics": [
     "banking"
    ],
