@@ -35,7 +35,8 @@ h1 { margin: 4px 0 2px; font: 700 34px/1.1 "Source Serif 4", Georgia, serif; let
 .bars b { text-align: right; color: var(--ink); font-variant-numeric: tabular-nums; }
 .fine { font-size: 12px; }
 
-.filter { position: sticky; top: 0; z-index: 2; background: var(--bg); display: flex; gap: 6px; padding: 12px 0; overflow-x: auto; }
+.filter { position: sticky; top: 0; z-index: 2; background: var(--bg); padding: 10px 0; display: grid; gap: 8px; }
+.filter .row { display: flex; gap: 6px; overflow-x: auto; scrollbar-width: none; }
 .filter input { position: absolute; opacity: 0; pointer-events: none; }
 .filter label { flex: none; padding: 6px 12px; border: 1px solid var(--line); border-radius: 999px; font-size: 14px; cursor: pointer; background: var(--card); }
 .filter label small { color: var(--muted); margin-left: 2px; }
@@ -45,7 +46,12 @@ h1 { margin: 4px 0 2px; font: 700 34px/1.1 "Source Serif 4", Georgia, serif; let
 
 body:has(#p-ESI:checked) .card:not([data-p="ESI"]),
 body:has(#p-FM:checked) .card:not([data-p="FM"]),
-body:has(#p-GA:checked) .card:not([data-p="GA"]) { display: none; }
+body:has(#p-GA:checked) .card:not([data-p="GA"]),
+body:has(#d-0:checked) [data-d]:not([data-d="0"]), body:has(#d-1:checked) [data-d]:not([data-d="1"]),
+body:has(#d-2:checked) [data-d]:not([data-d="2"]), body:has(#d-3:checked) [data-d]:not([data-d="3"]),
+body:has(#d-4:checked) [data-d]:not([data-d="4"]), body:has(#d-5:checked) [data-d]:not([data-d="5"]),
+body:has(#d-6:checked) [data-d]:not([data-d="6"]) { display: none; }
+.filter .row + .row label { font-size: 13px; padding: 4px 10px; }
 
 .list { display: grid; gap: 12px; padding-bottom: 8px; }
 .card { display: grid; grid-template-columns: 44px 1fr; gap: 4px; background: var(--card); border: 1px solid var(--line); border-radius: 12px; padding: 16px 18px 14px 12px; }

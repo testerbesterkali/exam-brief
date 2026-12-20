@@ -24,6 +24,8 @@ UA = "Mozilla/5.0 (Macintosh; Intel Mac OS X 14_0) AppleWebKit/537.36 Chrome/131
 MAX_AGE_H = 36
 RBI_MAX_AGE_H = 96  # RBI posts a few releases a day and none at weekends
 KEEP = 30
+DAYS = 7
+DATA = ROOT / "public/data"
 PAPER_NAME = {"ESI": "Economic & Social Issues", "FM": "Finance & Management", "GA": "General Awareness"}
 
 FEEDS = [
@@ -217,8 +219,11 @@ def build(now=None):
     if len(ok) < 3:
         sys.exit(f"only {len(ok)} feeds answered; keeping the previous page")
 
+    DATA.mkdir(exist_ok=True)
+    past = load_days(now)
+    seen = {it["link"] for _, day in past for it in day}  # a story belongs to the first day it ranked
     items = []
-    for it in (x for r in ok for x in r):
+    for it in (x for r in ok for x in r if x["link"] not in seen):
         it["score"], it["topics"] = score(it, w, now)
         if it["score"] > 0:
             items.append(it)
@@ -236,31 +241,58 @@ def build(now=None):
         it["angle"] = n.get("angle", "") if isinstance(n.get("angle"), str) else ""
 
     sources = sorted({r[0]["source"] for r in ok if r})
-    page = render(items, history, w, now, sources, written=bool(notes))
+    data = [{k: (v.isoformat() if k == "when" else v) for k, v in it.items() if k != "body"} for it in items]
+    (DATA / f"{now:%Y-%m-%d}.json").write_text(json.dumps({"updated": now.isoformat(), "items": data}, indent=1))
+    page = render([(now.date(), items)] + past[:DAYS - 1], history, w, now, sources, written=bool(notes))
     out = ROOT / "public/index.html"
     tmp = out.with_suffix(".tmp")
     tmp.write_text(page)
     os.replace(tmp, out)
-    data = [{k: (v.isoformat() if k == "when" else v) for k, v in it.items() if k != "body"} for it in items]
-    (ROOT / "public/data/news.json").write_text(json.dumps({"updated": now.isoformat(), "items": data}, indent=1))
     print(f"{len(items)} stories from {len(sources)} sources -> {out}")
+
+
+def load_days(now):
+    """Earlier days' saved briefs, newest first: [(date, items)]."""
+    days = []
+    for f in sorted(DATA.glob("20??-??-??.json"), reverse=True):
+        d = datetime.strptime(f.stem, "%Y-%m-%d").date()
+        if d >= now.date():
+            continue
+        items = json.loads(f.read_text())["items"]
+        for it in items:
+            it["when"] = datetime.fromisoformat(it["when"])
+        days.append((d, items))
+    return days
 
 
 def ago(when, now):
     h = int((now - when).total_seconds() // 3600)
-    return "just now" if h < 1 else f"{h}h ago"
+    return "just now" if h < 1 else f"{h}h ago" if h < 24 else f"{when:%d %b, %H:%M}"
 
 
-def render(items, history, w, now, sources, written):
+def render(days, history, w, now, sources, written):
+    items = days[0][1]
     e = html.escape
     totals = {k: sum(map(sum, p.values())) for k, p in history.items()}
     top_topics = sorted(w, key=lambda k: -w[k])[:8]
     bars = "".join(
         f'<li><span>{e(TOPICS[k][1])}</span><i style="--w:{w[k]}%"></i><b>{totals[k]}</b></li>' for k in top_topics)
-    counts = {p: sum(TOPICS[it["topics"][0]][0] == p for it in items) for p in PAPER_NAME}
     chips = "".join(
-        f'<input type="radio" name="p" id="p-{p}" value="{p}"><label for="p-{p}">{p} <small>{counts[p]}</small></label>'
-        for p in PAPER_NAME)
+        f'<input type="radio" name="p" id="p-{p}" value="{p}"><label for="p-{p}">{p}</label>' for p in PAPER_NAME)
+    day_chips = "".join(
+        f'<input type="radio" name="d" id="d-{i}"{" checked" if i == 0 else ""}><label for="d-{i}">'
+        f'{"Today" if i == 0 else f"{d:%a %d}"} <small>{len(its)}</small></label>' for i, (d, its) in enumerate(days))
+    cards = []
+    for di, (_, day_items) in enumerate(days):
+        cards += render_cards(di, day_items, totals, now)
+        if not day_items:
+            cards.append(f'<p class="empty" data-d="{di}">No new exam-relevant stories this day.</p>')
+    note = "Notes written by Claude from each story." if written else "Key lines picked from each story."
+    return PAGE.format(**locals(), src=e(", ".join(sources)), n=len(items), all_cards="".join(cards))
+
+
+def render_cards(di, items, totals, now):
+    e = html.escape
     shown_concepts, cards = set(), []
     for rank, it in enumerate(items, 1):
         k = it["topics"][0]
@@ -273,7 +305,7 @@ def render(items, history, w, now, sources, written):
             shown_concepts.add(k)
             concept = f'<details><summary>Revise: {e(q)}</summary><p>{e(a)}</p></details>'
         others = "".join(f'<span class="tag">{e(TOPICS[t][1])}</span>' for t in it["topics"][1:3])
-        cards.append(f"""<article class="card" data-p="{paper}">
+        cards.append(f"""<article class="card" data-p="{paper}" data-d="{di}">
 <div class="rank">{rank:02d}</div>
 <div class="body">
 <p class="meta"><span class="paper {paper}" title="{PAPER_NAME[paper]}">{paper}</span><span class="tag main">{e(name)}</span>{others}<span class="pyq" title="Question-stem matches for this topic, RBI Grade B 2021–25">{totals[k]} PYQs</span></p>
@@ -281,10 +313,10 @@ def render(items, history, w, now, sources, written):
 <ul class="pts">{bullets}</ul>{angle}{concept}
 <p class="src">{e(it['source'])}{also} · {ago(it['when'], now)}</p>
 </div></article>""")
-    if not cards:
-        cards.append('<p class="empty">No exam-relevant stories in the last 36 hours. Check back tomorrow.</p>')
-    note = "Notes written by Claude from each story." if written else "Key lines picked from each story."
-    return f"""<!doctype html>
+    return cards
+
+
+PAGE = """<!doctype html>
 <html lang="en"><head>
 <meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
 <title>Exam Brief · {now:%d %b %Y}</title>
@@ -295,7 +327,7 @@ def render(items, history, w, now, sources, written):
 <div class="wrap">
 <p class="kicker">RBI Grade B · NABARD · SEBI — Phase 2</p>
 <h1>Exam Brief</h1>
-<p class="date">{now:%A, %d %B %Y} <span>· updated {now:%H:%M} IST · {len(items)} stories · {e(", ".join(sources))}</span></p>
+<p class="date">{now:%A, %d %B %Y} <span>· updated {now:%H:%M} IST · {n} new stories · {src}</span></p>
 </div></header>
 <main class="wrap">
 <section class="how">
@@ -305,13 +337,14 @@ def render(items, history, w, now, sources, written):
 <p class="fine">Numbers are question-stem matches across ESI, FM and GA papers, 2021–25.</p>
 </details>
 </section>
-<form class="filter" aria-label="Filter by paper">
-<input type="radio" name="p" id="p-all" value="all" checked><label for="p-all">All <small>{len(items)}</small></label>{chips}
+<form class="filter" aria-label="Filter by day and paper">
+<div class="row">{day_chips}</div>
+<div class="row"><input type="radio" name="p" id="p-all" value="all" checked><label for="p-all">All papers</label>{chips}</div>
 </form>
 <div class="list">
-{"".join(cards)}
+{all_cards}
 </div>
-<footer>Headlines link to the original publishers. Refreshed every morning at 06:30 IST.</footer>
+<footer>Headlines link to the original publishers. Refreshed every morning at 06:30 IST; each day keeps the stories that first ranked that day.</footer>
 </main>
 </body></html>
 """
