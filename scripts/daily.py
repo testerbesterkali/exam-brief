@@ -281,7 +281,7 @@ def render(days, history, w, now, sources, written):
         f'<input type="radio" name="p" id="p-{p}" value="{p}"><label for="p-{p}">{p}</label>' for p in PAPER_NAME)
     day_chips = "".join(
         f'<input type="radio" name="d" id="d-{i}"{" checked" if i == 0 else ""}><label for="d-{i}">'
-        f'{"Today" if i == 0 else f"{d:%a %d}"} <small>{len(its)}</small></label>' for i, (d, its) in enumerate(days))
+        f'{d:%a %d} <small>{len(its)}</small></label>' for i, (d, its) in enumerate(days))
     cards = []
     for di, (_, day_items) in enumerate(days):
         cards += render_cards(di, day_items, totals, now)
@@ -344,7 +344,7 @@ PAGE = """<!doctype html>
 <div class="list">
 {all_cards}
 </div>
-<footer>Headlines link to the original publishers. Refreshed every morning at 06:30 IST; each day keeps the stories that first ranked that day.</footer>
+<footer>Headlines link to the original publishers. Refreshed every morning; each day keeps the stories that first ranked that day.</footer>
 </main>
 </body></html>
 """

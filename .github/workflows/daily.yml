@@ -1,7 +1,8 @@
 name: Daily brief
 on:
   schedule:
-    - cron: "0 1 * * *"   # 06:30 IST
+    - cron: "0 0 * * *"    # 05:30 IST; GitHub often starts scheduled runs hours late
+    - cron: "30 5 * * *"   # 11:00 IST backup; a rerun on the same day just refreshes that day
   workflow_dispatch:
   push:
     branches: [main]
@@ -35,4 +36,9 @@ jobs:
       - uses: actions/upload-pages-artifact@v3
         with: { path: public }
       - id: deploy
+        uses: actions/deploy-pages@v4
+        continue-on-error: true   # Pages API sometimes fails right after upload; retry once
+      - if: steps.deploy.outcome == 'failure'
+        run: sleep 60
+      - if: steps.deploy.outcome == 'failure'
         uses: actions/deploy-pages@v4
