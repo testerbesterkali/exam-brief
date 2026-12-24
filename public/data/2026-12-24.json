@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-24T03:18:01.330851+05:30",
+ "updated": "2026-12-24T10:31:49.478176+05:30",
  "items": [
   {
    "source": "The Hindu",
@@ -7,7 +7,7 @@
    "link": "https://www.thehindu.com/news/national/karnataka/iimb-a-place-where-start-ups-can-dream-big-and-take-off-sebi-chairman/article71849975.ece",
    "when": "2026-12-24T00:54:55+05:30",
    "desc": "Addressing young entrepreneurs and start-ups, Mr. Panday urged researchers and students to engage actively with SEBI, in terms of rigorous research, constructive criticism and informed debates, all leading to better regulations.",
-   "score": 85.8,
+   "score": 81.4,
    "topics": [
     "markets"
    ],
@@ -25,7 +25,7 @@
    "link": "https://www.thehindubusinessline.com/money-and-banking/india-trims-treasury-bill-sale-as-rbi-rejects-long-tenor-bids/article71848302.ece",
    "when": "2026-12-23T19:14:11+05:30",
    "desc": "The government planned to raise \u20b923,000 crore via 91-, 182-, and 364-day T-bills on Wednesday but raised only \u20b92,625 crore through 91-day notes at 6.1077%",
-   "score": 82.4,
+   "score": 78.0,
    "topics": [
     "markets"
    ],
@@ -42,7 +42,7 @@
    "link": "https://www.thehindu.com/news/national/gst-bills-will-reduce-compliance-costs-further-ease-of-doing-business-sitharaman/article71850171.ece",
    "when": "2026-12-23T23:51:38+05:30",
    "desc": "Finance Minister says Bills will provide certainty; provisions entail removing GST officers\u2019 power to arrest, raising the prosecution threshold to \u20b95 crore, and abolishing tax notices if the sum involved is below \u20b910,000 crore",
-   "score": 75.6,
+   "score": 71.8,
    "topics": [
     "budget"
    ],
@@ -62,7 +62,7 @@
    "link": "https://www.thehindu.com/business/Industry/pm-surya-ghar-covers-75-lakh-households-subsidy-payout-tops-39522-crore/article71849851.ece",
    "when": "2026-12-23T21:49:07+05:30",
    "desc": "The MNRE minister informed that 1 lakh installations are being facilitated every five days.",
-   "score": 74.5,
+   "score": 70.7,
    "topics": [
     "budget"
    ],
@@ -76,11 +76,47 @@
   },
   {
    "source": "The Hindu",
+   "title": "A year when Andhra Pradesh battled drought and flooding in the same agricultural hydrological year",
+   "link": "https://www.thehindu.com/news/national/andhra-pradesh/a-year-when-andhra-pradesh-battled-both-drought-and-flooding-in-the-same-agricultural-hydrological-year/article71848996.ece",
+   "when": "2026-12-24T07:56:33+05:30",
+   "desc": "In 2026, the State witnessed one of the driest spells in the recent El Nino years, due to unequal distribution of rainfall, resulting in abundance for some regions and prolonged dry spells for others",
+   "score": 70.2,
+   "topics": [
+    "agri"
+   ],
+   "also": [],
+   "bullets": [
+    "Health Matters Ramya Kannan writes to you on getting to good health, and staying there The Hindu On Books Books of the week, reviews, excerpts, new titles and features.",
+    "Amid severe El Ni\u00f1o-induced monsoon deficits and looming drought, farmers laying temporary PVC pipelines across dry fields to draw distant groundwater and irrigate the soil ahead of sowing.",
+    "Copyright\u00a9 2026, THG PUBLISHING PVT LTD. or its affiliated companies."
+   ],
+   "angle": ""
+  },
+  {
+   "source": "The Hindu",
+   "title": "Could the Bank of Maharashtra have thwarted the cyber-attack?",
+   "link": "https://www.thehindu.com/sci-tech/science/could-the-bank-of-maharashtra-have-thwarted-the-cyber-attack/article71851284.ece",
+   "when": "2026-12-24T06:48:42+05:30",
+   "desc": "While the police investigation will take time to unravel the modus in full, the episode raises questions about how banking security is implemented and whether this specific attack could have been prevented",
+   "score": 69.7,
+   "topics": [
+    "digital"
+   ],
+   "also": [],
+   "bullets": [
+    "Health Matters Ramya Kannan writes to you on getting to good health, and staying there The Hindu On Books Books of the week, reviews, excerpts, new titles and features.",
+    "Between December 14 and 17, unknown attackers moved \u20b992.54 crore from institutional accounts (and a few private accounts) at the Bank of Maharashtra, in 1,113 transactions across 57 banks.",
+    "The Reserve Bank of India (RBI) 2025 authentication directions require two distinct factors for digital payments, and one must be generated afresh, or \u2018proved\u2019, for each transaction."
+   ],
+   "angle": ""
+  },
+  {
+   "source": "The Hindu",
    "title": "BJP chief, Madhya Pradesh CM inaugurate diversion irrigation project to bring Narmada water to Vindhya region",
    "link": "https://www.thehindu.com/news/national/madhya-pradesh/bjp-chief-madhya-pradesh-cm-inaugurate-diversion-irrigation-project-to-bring-narmada-water-to-vindhya-region/article71849469.ece",
    "when": "2026-12-24T01:44:48+05:30",
    "desc": "At a ceremony in Satna to launch the project, Mr. Nabin said that the project had first been envisioned by former Prime Minister Atal Bihari Vajpayee.",
-   "score": 70.7,
+   "score": 67.1,
    "topics": [
     "agri"
    ],
@@ -98,7 +134,7 @@
    "link": "https://www.thehindu.com/sci-tech/health/a-new-tool-to-measure-the-double-burden-of-malnutrition-in-india/article71817215.ece",
    "when": "2026-12-23T18:52:20+05:30",
    "desc": "Children can often fall into more than one category of malnutrition. For example, a child may be stunted and underweight, wasted and underweight, or fall into all three categories. Our tool helps calculate this",
-   "score": 69.2,
+   "score": 65.5,
    "topics": [
     "social"
    ],
@@ -116,7 +152,7 @@
    "link": "https://www.thehindubusinessline.com/money-and-banking/upi-merchant-charges-remain-on-hold-as-government-defers-mdr-rollout/article71849898.ece",
    "when": "2026-12-23T21:21:15+05:30",
    "desc": "The proposed framework includes differentiated charges for large merchant transactions while retaining exemptions for individuals and eligible small merchants.",
-   "score": 68.5,
+   "score": 65.0,
    "topics": [
     "digital"
    ],
@@ -133,7 +169,7 @@
    "link": "https://www.thehindubusinessline.com/economy/agri-business/ahilyanagar-tops-maharashtras-drought-hit-districts-5-districts-account-for-31-of-affected-farmers/article71847797.ece",
    "when": "2026-12-23T17:10:47+05:30",
    "desc": "Beed reported 9.43 lakh affected farmers, followed by Solapur at 9.20 lakh, Nanded at 7.70 lakh and Chhatrapati Sambhajinagar at 7.35 lakh",
-   "score": 66.5,
+   "score": 62.9,
    "topics": [
     "agri"
    ],
@@ -150,7 +186,7 @@
    "link": "https://www.thehindubusinessline.com/economy/logistics/acme-green-hydrogen-withdraws-52474-crore-thoothukudi-project-surrenders-220-acres-to-voc-port-authority/article71848372.ece",
    "when": "2026-12-23T17:14:57+05:30",
    "desc": "The company surrendered the land to the port authority in June 2026, after failing to make progress on the proposed project for nearly two years",
-   "score": 64.0,
+   "score": 60.5,
    "topics": [
     "climate"
    ],
@@ -167,7 +203,7 @@
    "link": "https://www.thehindubusinessline.com/economy/agri-business/dap-sales-surpass-rabi-projection-complex-fertilisers-see-sluggish-offtake/article71847756.ece",
    "when": "2026-12-23T12:17:14+05:30",
    "desc": "Cumulative DAP offtake at 38.55 lt exceeds requirement; Karnataka sees strong sales across categories despite water shortages",
-   "score": 64.0,
+   "score": 60.5,
    "topics": [
     "agri"
    ],
@@ -179,38 +215,38 @@
    "angle": ""
   },
   {
-   "source": "Mint",
-   "title": "GST evasion cases hit five-year high in FY26 at 5,266, involving \u20b940,449 crore; Infosys, NHAI among companies named",
-   "link": "https://www.livemint.com/economy/gst-evasion-cases-hit-five-year-high-in-fy26-at-5-266-involving-rs-40-449-crore-infosys-nhai-among-companies-named-11797938980834.html",
-   "when": "2026-12-22T17:33:19+05:30",
-   "desc": "In a written reply to a question in the Rajya Sabha, Minister of State for Finance Pankaj Chaudhary provided details of GST evasion cases booked against corporate entities over the five financial years from FY22 to FY26, along with the names of the top 10 corporates linked to the irregularities.",
-   "score": 59.3,
+   "source": "The Hindu",
+   "title": "Nvidia CEO reiterates call for U.S. chip exports",
+   "link": "https://www.thehindu.com/sci-tech/technology/nvidia-ceo-reiterates-call-for-us-chip-exports/article71847598.ece",
+   "when": "2026-12-24T08:27:33+05:30",
+   "desc": "Mr. Huang announced a major change to Nvidia's business model ahead of his third hearing in Washington on December 10",
+   "score": 57.4,
    "topics": [
-    "budget"
+    "trade"
    ],
    "also": [],
    "bullets": [
-    "(AI image)\" width=\"600\" height=\"338\" fetchpriority=\"high\" loading=\"eager\"/> According to the data shared in Parliament, 5,266 GST evasion cases were booked against corporates in FY26, compared with 4,718 cases in FY25, involving \u20b983,815 crore.",
-    "According to the data shared in Parliament, 5,266 GST evasion cases were booked against corporates in FY26, compared with 4,718 cases in FY25, involving \u20b9 83,815 crore.",
-    "The number stood at 3,592 in FY23, involving \u20b9 54,387 crore, and 2,821 in FY22, involving \u20b9 25,824 crore."
+    "Huang announced a major change to Nvidia's business model ahead of his third hearing in Washington on December 10 Science For All The weekly newsletter from science writers takes the jargon out of science and puts the fun in!",
+    "File | Photo Credit: Reuters Nvidia chief Jensen Huang has once again argued that American chips should dominate the global market in an interview posted online Tuesday, just one day after Congress approved new export restrictions.",
+    "We want America's AI tech stack, chip stack to be 80 percent of the world, 90 percent of the world,\" the 63-year-old tech executive said on the \"No Priors\" podcast."
    ],
    "angle": ""
   },
   {
    "source": "The Hindu",
-   "title": "CPI(M), PDP flag 33.5% dip in enrolment of Muslim students in J&K\u2019s higher educational institutions",
-   "link": "https://www.thehindu.com/news/national/jammu-and-kashmir/cpim-pdp-flag-335-dip-in-enrolment-of-muslim-students-in-jks-higher-educational-institutions/article71849654.ece",
-   "when": "2026-12-23T22:53:55+05:30",
-   "desc": "CPI(M)\u2019s M.Y. Tarigami calls for the constitution of an independent expert committee to examine the underlying causes for the decline, identify institutional and socio-economic gaps, and recommend appropriate interventions",
-   "score": 58.8,
+   "title": "Apple growers foresee a bitter future under India-U.S. trade deal",
+   "link": "https://www.thehindu.com/news/national/apple-growers-foresee-a-bitter-future-under-india-us-trade-deal/article71848738.ece",
+   "when": "2026-12-24T06:39:13+05:30",
+   "desc": "Apple growers in Himachal Pradesh, Jammu and Kashmir, and Uttarakhand have expressed concerns, saying if the agreement is implemented under the terms currently being discussed, without adequate safeguards for Indian growers, it could prove to be an economic death warrant for the sector",
+   "score": 56.7,
    "topics": [
-    "prices"
+    "trade"
    ],
    "also": [],
    "bullets": [
-    "Tarigami and Peoples Democratic Party (PDP) legislator Waheed-ur-Rehmaan Parra on Wednesday (December 23, 2026) raised an alarm on the 33.5% fall in enrolment of Muslim students in higher educational institutions in J&K.",
-    "The All India Survey on Higher Education (AISHE) 2023-24, shared by Union Education Minister Pralhad Joshi in Parliament, has reported the noticeable decline.",
-    "The survey has revealed a drop in enrolment of Muslim students by 33.5% between 2019-20 and 2023-24, with enrolment falling from 1.78 lakh students to 1.18 lakh students, that is, 59,831 fewer students."
+    "Indian apple growers currently receive approximately \u20b970\u2013\u20b980 per kg for their produce, while the cost of cultivation, has increased substantially.",
+    "At the same time, growers say, they continue to struggle to get remunerative prices for their produce and cheaper imports could make it increasingly difficult for them to sustain. | Photo Credit: IMRAN NISSAR With U.S.",
+    "They say that Union Commerce Minister Piyush Goyal had indicated that the Minimum Import Price (MIP) for American apples would be fixed at \u20b950 per kg, however, the complete details of the agreement had not yet been made public."
    ],
    "angle": ""
   },
@@ -220,7 +256,7 @@
    "link": "https://www.thehindubusinessline.com/economy/indias-home-textile-industry-to-double-capex-to-7000-crore-amid-export-optimism/article71848456.ece",
    "when": "2026-12-23T16:09:18+05:30",
    "desc": "The proposed investments are expected to expand production capacity by 12-15 per cent, with exports driving the industry\u2019s growth outlook",
-   "score": 53.7,
+   "score": 50.8,
    "topics": [
     "trade"
    ],
@@ -237,7 +273,7 @@
    "link": "https://www.thehindubusinessline.com/markets/commodities/india-extends-countervailing-duty-on-malaysian-aluminium-wire-imports-till-june-2027/article71848299.ece",
    "when": "2026-12-23T15:18:29+05:30",
    "desc": "The extension follows an earlier duty measure and comes amid India\u2019s continued use of trade remedies against subsidised and dumped imports",
-   "score": 53.4,
+   "score": 50.5,
    "topics": [
     "trade"
    ],
@@ -254,7 +290,7 @@
    "link": "https://economictimes.indiatimes.com/news/economy/foreign-trade/indias-exports-to-fta-partners-surge-nearly-89-over-nine-years-commerce-ministry/articleshow/136977309.cms",
    "when": "2026-12-23T15:06:53+05:30",
    "desc": "India\u2019s exports to free trade agreement (FTA) partner countries rose 15.7% year-on-year to $123.1 billion in April-September FY27, according to the Commerce Ministry\u2019s year-end review. Exports to these markets have increased nearly 89% over nine years, from $65.17 billion in April-September FY18.",
-   "score": 53.3,
+   "score": 50.4,
    "topics": [
     "trade"
    ],
@@ -272,7 +308,7 @@
    "link": "https://www.thehindubusinessline.com/economy/agri-business/trade-pact-with-us-risks-gm-contamination-threatens-indian-farm-exports-to-eu-japan-mp-sudhakar-singh/article71847916.ece",
    "when": "2026-12-23T12:47:20+05:30",
    "desc": "\u201cThe agreement provides for imports of soybean edible oil, corn-based oilcake used as cattle feed, red sorghum, cotton and apples, among other products,\u201d Singh says",
-   "score": 52.4,
+   "score": 49.5,
    "topics": [
     "trade"
    ],
@@ -289,7 +325,7 @@
    "link": "https://economictimes.indiatimes.com/news/economy/foreign-trade/indias-trade-deals-could-put-6-6-billion-more-on-the-export-map-icra/articleshow/136969634.cms",
    "when": "2026-12-23T10:18:58+05:30",
    "desc": "ICRA estimates new trade agreements could lift five Indian export sectors by USD 6.6 billion above normal growth by FY2031. Exports could reach USD 65.7 billion by FY2031, compared with USD 59.1 billion under the trend growth scenario. Textiles and apparel may generate 58 per cent of gains, while sector expansion could require nearly Rs 31,000 crore. The EU agreement is expected to eliminate duties on 90.",
-   "score": 51.4,
+   "score": 48.5,
    "topics": [
     "trade"
    ],
@@ -307,7 +343,7 @@
    "link": "https://economictimes.indiatimes.com/industry/banking/finance/banking/indian-bank-internet-banking-outage-enters-fourth-day-affecting-1-2-cr-customers/articleshow/136972243.cms",
    "when": "2026-12-23T12:04:11+05:30",
    "desc": "Indian Bank has yet to restore internet banking after four days of disruption to banking operations. It attributed the interruption to urgent maintenance and recommended the IndSMART app, UPI or ATMs for transactions. The outage affected around 1.2 crore internet banking customers and no timeline for restoring access was provided. As of September 2026, it reported 2.66 crore mobile banking users and 2.89 crore UPI users.",
-   "score": 51.2,
+   "score": 48.3,
    "topics": [
     "digital"
    ],
@@ -320,18 +356,20 @@
    "angle": ""
   },
   {
-   "source": "Economic Times",
-   "title": "A tariff reset for Bharat\u2019s farms: Turning relief into export opportunity",
-   "link": "https://economictimes.indiatimes.com/news/economy/agriculture/a-tariff-reset-for-bharats-farms-turning-relief-into-export-opportunity/articleshow/136955105.cms",
-   "when": "2026-12-22T20:16:28+05:30",
-   "desc": "The trade agreements offer relief from tariff-related uncertainty, restore a measure of competitiveness for Indian exporters",
-   "score": 45.7,
+   "source": "The Hindu",
+   "title": "India voices support for Catherine Pollard; criticises UNSC\u2019s inability to name Guterres\u2019 successor in time",
+   "link": "https://www.thehindu.com/news/national/india-voices-support-for-catherine-pollard-criticises-unscs-inability-to-name-guterres-successor-in-time/article71851388.ece",
+   "when": "2026-12-24T09:07:28+05:30",
+   "desc": "The new caretaker Secretary-General was administered the oath of office by President of the 81st session of the General Assembly Khalilur Rahman in the United Nations General Assembly hall",
+   "score": 40.5,
    "topics": [
-    "trade"
+    "world"
    ],
    "also": [],
    "bullets": [
-    "The trade agreements offer relief from tariff-related uncertainty, restore a measure of competitiveness for Indian exporters Enter Stock Quotes, News, Mutual Funds and more to search News English Edition | ePaper | ET TV Loading..."
+    "Health Matters Ramya Kannan writes to you on getting to good health, and staying there The Hindu On Books Books of the week, reviews, excerpts, new titles and features.",
+    "General Assembly and Bangladesh's Minister of Foreign Affairs Khalilur Rahman, at United Nations headquarters, on December 23, 2026.",
+    "Pollard was administered the oath of office by president of the 81st session of the General Assembly Khalilur Rahman in the United Nations General Assembly hall on Wednesday (December 23, 2026)."
    ],
    "angle": ""
   },
@@ -341,7 +379,7 @@
    "link": "https://www.livemint.com/economy/govt-weighs-negative-list-creditors-expedite-group-insolvency-resolution-framework-time-consuming-value-destructive-11797941794843.html",
    "when": "2026-12-23T06:30:16+05:30",
    "desc": "At present, with no formal group bankruptcy framework, insolvency of individual firms of a group is resolved separately, making the process complex, time-consuming and often value-destructive",
-   "score": 40.9,
+   "score": 38.5,
    "topics": [
     "risk"
    ],
@@ -350,41 +388,6 @@
     "Under the proposed rules being discussed for a voluntary group insolvency framework, the government is weighing a \u201cnegative list\u201d of actions that a group committee of creditors (CoC) cannot take.",
     "At present, insolvency of individual firms of a group is resolved separately.",
     "To address this issue, the amended Insolvency and Bankruptcy Code in April 2026 introduced a \u201cgroup insolvency\u201d framework, but it requires rules and regulations to be operational."
-   ],
-   "angle": ""
-  },
-  {
-   "source": "The Hindu",
-   "title": "ISRO should make satellites capable of monitoring farm fires around the clock: Rajya Sabha Standing Committee",
-   "link": "https://www.thehindu.com/news/national/isro-should-make-satellites-capable-of-monitoring-farm-fires-around-the-clock-rajya-sabha-standing-committee/article71849670.ece",
-   "when": "2026-12-23T21:57:47+05:30",
-   "desc": "The recommendation came in the wake of media reports that farmers were resorting to small-scale or nocturnal stubble burning to evade satellite detection",
-   "score": 35.1,
-   "topics": [
-    "science"
-   ],
-   "also": [],
-   "bullets": [
-    "Health Matters Ramya Kannan writes to you on getting to good health, and staying there The Hindu On Books Books of the week, reviews, excerpts, new titles and features.",
-    "The committee also proposed a space-based application linked to digital land records that could send real-time alerts to the authorities.",
-    "The recommendation came in the wake of media reports that farmers were resorting to small-scale or nocturnal stubble burning to evade satellite detection."
-   ],
-   "angle": ""
-  },
-  {
-   "source": "BusinessLine",
-   "title": "RBI imposes \u20b92.92 crore penalty on Canara Bank",
-   "link": "https://www.thehindubusinessline.com/money-and-banking/rbi-imposes-292-crore-penalty-on-canara-bank/article66843026.ece",
-   "when": "2026-12-22T15:59:14+05:30",
-   "desc": "For non-compliance with its directions on \u2018Interest Rate on Advances\u2019, \u2018Interest Rate on Deposits",
-   "score": 33.1,
-   "topics": [
-    "policy"
-   ],
-   "also": [],
-   "bullets": [
-    "For non-compliance with its directions on \u2018Interest Rate on Advances\u2019, \u2018Interest Rate on Deposits 0 ?",
-    "'text-green' : 'text-red') + '\">'; htmlElements += (tickerData[i].Pricediff > 0 ?"
    ],
    "angle": ""
   }
