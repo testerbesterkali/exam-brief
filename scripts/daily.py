@@ -156,6 +156,14 @@ def find_key(obj, key):
     return ""
 
 
+def whole_sentences(text, limit=2500):
+    """Cut to the limit without leaving a half sentence at the end."""
+    if len(text) <= limit:
+        return text
+    cut = text[:limit]
+    return cut[:cut.rfind(". ") + 1] or cut
+
+
 def body_text(url):
     """First paragraphs of the article, used only as summariser input."""
     try:
@@ -169,11 +177,12 @@ def body_text(url):
         except ValueError:
             continue
         if body:
-            return clean(body)[:2500]
+            body = re.sub(r"^((?:\w+ ){0,2}\w+) (?=\1\b)", "", clean(body))  # dateline: "Pune Pune police…"
+            return whole_sentences(body)
     page = re.sub(r"<(script|style|noscript)\b.*?</\1>", " ", page, flags=re.S | re.I)  # JS can hold "<p" strings
     paras = [clean(p) for p in re.findall(r"<p[^>]*>(.*?)</p>", page, re.S)]
     paras = [p for p in paras if len(p) > 80 and "subscri" not in p.lower() and "cookie" not in p.lower()]
-    return " ".join(paras)[:2500]
+    return whole_sentences(" ".join(paras))
 
 
 SENT = re.compile(r"(?<=[.!?])\s+(?=[A-Z₹\"'‘“(0-9])")
@@ -183,20 +192,28 @@ SENT = re.compile(r"(?<=[.!?])\s+(?=[A-Z₹\"'‘“(0-9])")
 JUNK = re.compile(r"\s\|\s|[{}<>=]|';|\+ ?'|\w\(\w*\)|\[i\]|\s\d ?\?$")
 
 
+# Sentences that only make sense after the one before, or that point elsewhere.
+FRAGMENT = re.compile(r"^(?:And|But|So|Also|However|He|She|They|It|This|These)\b|https?://|\bAlso Read\b|"
+                      r"\bwrites to you\b|\bnewsletter\b|\bsign up\b|\bclick here\b", re.I)
+
+
 def extract_bullets(item):
     """No API key: pick the most fact-dense sentences (numbers, exam terms) — max 3, short."""
     text = item["desc"] + " " + item.get("body", "")
+    text = re.sub(r"\bAlso Read:.*?https?://\S+|https?://\S+", " ", text)  # related links run into the next sentence
     seen, sents = set(), []
     for i, s in enumerate(SENT.split(text)):
         s = s.strip()
         key = s[:60].lower()
-        if not 40 <= len(s) <= 260 or key in seen or JUNK.search(s):
+        if not 40 <= len(s) <= 260 or key in seen or JUNK.search(s) or FRAGMENT.search(s) \
+                or (s.count('"') + s.count("“") + s.count("”")) % 2:  # a quote cut in half
             continue
         seen.add(key)
         facts = len(re.findall(r"\d|₹|%|\bper cent\b|\bcrore\b|\blakh\b", s))
         terms = sum(bool(PATTERNS[k].search(s)) for k in item["topics"])
         sents.append((facts * 0.6 + terms * 2 - i * 0.4, i, s))
-    best = sorted(sorted(sents, reverse=True)[:3], key=lambda x: x[1])
+    # The lead sentence carries the who/what/how much, so it always stays; the rest by fact density.
+    best = sorted(sents[:1] + sorted(sents[1:], reverse=True)[:2], key=lambda x: x[1])
     return [s for *_, s in best] or [item["desc"][:240]]
 
 

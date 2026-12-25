@@ -50,6 +50,16 @@ def test():
                     "DRC outbreak | Explained Why is the outbreak causing concern?", "topics": ["agri"]}
     assert d.extract_bullets(junk) == ["Prices fell sharply this week across most mandis in the state."]
     assert d.find_key([{"@graph": [{"x": 1}, {"articleBody": "Text"}]}], "articleBody") == "Text"
+    story = {"desc": "", "topics": ["digital"], "body": (
+        "Police have questioned 30 people in the ₹92-crore cyber fraud probe, an official said. "
+        "And the number may increase as the investigation progresses, he said. "
+        "Health Matters Ramya Kannan writes to you on getting to good health, and staying there. "
+        "Also Read: Could the bank have thwarted it? https://x/y "
+        "Teams have examined nearly 60,000 accounts across 4 States so far this month.")}
+    assert d.extract_bullets(story) == [
+        "Police have questioned 30 people in the ₹92-crore cyber fraud probe, an official said.",
+        "Teams have examined nearly 60,000 accounts across 4 States so far this month."], d.extract_bullets(story)
+    assert d.whole_sentences("One two. Three four. Five", 22) == "One two. Three four."
     print("ok")
 
 
