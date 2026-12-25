@@ -60,6 +60,13 @@ def test():
         "Police have questioned 30 people in the ₹92-crore cyber fraud probe, an official said.",
         "Teams have examined nearly 60,000 accounts across 4 States so far this month."], d.extract_bullets(story)
     assert d.whole_sentences("One two. Three four. Five", 22) == "One two. Three four."
+    for raw, want in [("New Delhi Chartered accountants said", "Chartered accountants said"),
+                      ("Bengaluru The Karnataka government", "The Karnataka government"),
+                      ("Pune Pune police have", "Pune police have"),
+                      ("The Gujarat government on Friday", "The Gujarat government on Friday"),
+                      ("India and Nepal agreed", "India and Nepal agreed")]:
+        assert d.DATELINE.sub("", raw) == want, (raw, d.DATELINE.sub("", raw))
+    assert len(d.SENT.split("Chief Minister D.K. Shivakumar said on Friday. The Centre pays ₹2,750.")) == 2
     print("ok")
 
 

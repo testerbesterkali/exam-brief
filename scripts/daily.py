@@ -177,7 +177,9 @@ def body_text(url):
         except ValueError:
             continue
         if body:
-            body = re.sub(r"^((?:\w+ ){0,2}\w+) (?=\1\b)", "", clean(body))  # dateline: "Pune Pune police…"
+            body = clean(body)
+            if "thehindu" in url:  # Hindu group bodies open with a bare dateline: "New Delhi Chartered accountants…"
+                body = DATELINE.sub("", body)
             return whole_sentences(body)
     page = re.sub(r"<(script|style|noscript)\b.*?</\1>", " ", page, flags=re.S | re.I)  # JS can hold "<p" strings
     paras = [clean(p) for p in re.findall(r"<p[^>]*>(.*?)</p>", page, re.S)]
@@ -185,7 +187,12 @@ def body_text(url):
     return whole_sentences(" ".join(paras))
 
 
-SENT = re.compile(r"(?<=[.!?])\s+(?=[A-Z₹\"'‘“(0-9])")
+# Sentence breaks, but not after initials or short titles: "D.K. Shivakumar", "Dr. Rao", "Rs. 500".
+SENT = re.compile(r"(?<!\b[A-Z]\.)(?<!\bMr\.)(?<!\bDr\.)(?<!\bRs\.)(?<!\bNo\.)(?<!\bSt\.)(?<!\bMs\.)"
+                  r"(?<=[.!?])\s+(?=[A-Z₹\"'‘“(0-9])")
+# One or two capitalised words before the real first word; repeated city ("Pune Pune police") included.
+DATELINE = re.compile(r"^(?!(?:The|A|An|In|On|At|As|After|With|For|Amid|Under|India|Indian|Union|Prime|Chief)\b)"
+                      r"(?:([A-Z][A-Za-z]+(?: [A-Z][A-Za-z]+)?) (?=\1\b)|[A-Z][A-Za-z]+(?: (?!The\b|An?\b)[A-Z][a-z]+)? (?=[A-Z][a-z]))")
 
 
 # Page code that slips past the script strip, and inline "Topic | Explained" links.
@@ -197,24 +204,35 @@ FRAGMENT = re.compile(r"^(?:And|But|So|Also|However|He|She|They|It|This|These)\b
                       r"\bwrites to you\b|\bnewsletter\b|\bsign up\b|\bclick here\b", re.I)
 
 
+def usable(s):
+    return 40 <= len(s) <= 320 and not JUNK.search(s) and not FRAGMENT.search(s) \
+        and not (s.count('"') + s.count("“") + s.count("”")) % 2  # a quote cut in half
+
+
 def extract_bullets(item):
-    """No API key: pick the most fact-dense sentences (numbers, exam terms) — max 3, short."""
-    text = item["desc"] + " " + item.get("body", "")
-    text = re.sub(r"\bAlso Read:.*?https?://\S+|https?://\S+", " ", text)  # related links run into the next sentence
-    seen, sents = set(), []
-    for i, s in enumerate(SENT.split(text)):
-        s = s.strip()
-        key = s[:60].lower()
-        if not 40 <= len(s) <= 260 or key in seen or JUNK.search(s) or FRAGMENT.search(s) \
-                or (s.count('"') + s.count("“") + s.count("”")) % 2:  # a quote cut in half
-            continue
-        seen.add(key)
+    """No API key: the article's opening line, then the two most fact-dense other sentences."""
+    strip = lambda t: re.sub(r"\bAlso Read:.*?https?://\S+|https?://\S+", " ", t)  # links run into the next sentence
+    body = [x.strip() for x in SENT.split(strip(item.get("body", "")))]
+    desc = [x.strip() for x in SENT.split(strip(item["desc"]))]
+    body, desc = [x for x in body if usable(x)], [x for x in desc if usable(x)]
+    # The opening line carries the who/what/how much. Publisher teasers sometimes skip it, so prefer the body's.
+    lead = ([x for x in body if x[0] not in "\"“‘'"] or desc)[:1]  # a quote makes a weak opener
+
+    def score(i, s, teaser):
         facts = len(re.findall(r"\d|₹|%|\bper cent\b|\bcrore\b|\blakh\b", s))
         terms = sum(bool(PATTERNS[k].search(s)) for k in item["topics"])
-        sents.append((facts * 0.6 + terms * 2 - i * 0.4, i, s))
-    # The lead sentence carries the who/what/how much, so it always stays; the rest by fact density.
-    best = sorted(sents[:1] + sorted(sents[1:], reverse=True)[:2], key=lambda x: x[1])
-    return [s for *_, s in best] or [item["desc"][:240]]
+        return facts * 0.6 + terms * 2 + (2 if teaser else -i * 0.3)
+
+    ranked = sorted([(score(i, x, True), x) for i, x in enumerate(desc)] +
+                    [(score(i, x, False), x) for i, x in enumerate(body)], reverse=True)
+    picked = list(lead)
+    for _, x in ranked:
+        if len(picked) == 3:
+            break
+        w = words(x)
+        if all(len(w & words(p)) / max(1, len(w)) < 0.6 for p in picked):  # skip near-repeats
+            picked.append(x)
+    return picked or [item["desc"][:240]]
 
 
 def claude_bullets(items, key):
