@@ -45,6 +45,11 @@ def test():
     it = {"desc": "Short. The government cut GST on cement to 18% from 28%, saving ₹40,000 crore a year for builders.",
           "topics": ["budget"]}
     assert d.extract_bullets(it)[0].startswith("The government cut GST")
+    junk = {"desc": "Prices fell sharply this week across most mandis in the state. "
+                    "'text-green' : 'text-red') + '\">'; htmlElements += (tickerData[i].Pricediff > 0 ? "
+                    "DRC outbreak | Explained Why is the outbreak causing concern?", "topics": ["agri"]}
+    assert d.extract_bullets(junk) == ["Prices fell sharply this week across most mandis in the state."]
+    assert d.find_key([{"@graph": [{"x": 1}, {"articleBody": "Text"}]}], "articleBody") == "Text"
     print("ok")
 
 

@@ -143,18 +143,44 @@ def dedupe(items):
     return kept
 
 
+def find_key(obj, key):
+    """First non-empty string under `key` anywhere in parsed JSON."""
+    if isinstance(obj, dict):
+        if isinstance(obj.get(key), str) and obj[key].strip():
+            return obj[key]
+        obj = list(obj.values())
+    if isinstance(obj, list):
+        for v in obj:
+            if found := find_key(v, key):
+                return found
+    return ""
+
+
 def body_text(url):
     """First paragraphs of the article, used only as summariser input."""
     try:
         page = get(url, timeout=12)
     except Exception:
         return ""
+    # Structured data for search engines holds the clean article text on most news sites.
+    for block in re.findall(r'<script[^>]+ld\+json[^>]*>(.*?)</script>', page, re.S | re.I):
+        try:
+            body = find_key(json.loads(block, strict=False), "articleBody")
+        except ValueError:
+            continue
+        if body:
+            return clean(body)[:2500]
+    page = re.sub(r"<(script|style|noscript)\b.*?</\1>", " ", page, flags=re.S | re.I)  # JS can hold "<p" strings
     paras = [clean(p) for p in re.findall(r"<p[^>]*>(.*?)</p>", page, re.S)]
     paras = [p for p in paras if len(p) > 80 and "subscri" not in p.lower() and "cookie" not in p.lower()]
     return " ".join(paras)[:2500]
 
 
 SENT = re.compile(r"(?<=[.!?])\s+(?=[A-Z₹\"'‘“(0-9])")
+
+
+# Page code that slips past the script strip, and inline "Topic | Explained" links.
+JUNK = re.compile(r"\s\|\s|[{}<>=]|';|\+ ?'|\w\(\w*\)|\[i\]|\s\d ?\?$")
 
 
 def extract_bullets(item):
@@ -164,7 +190,7 @@ def extract_bullets(item):
     for i, s in enumerate(SENT.split(text)):
         s = s.strip()
         key = s[:60].lower()
-        if not 40 <= len(s) <= 260 or key in seen:
+        if not 40 <= len(s) <= 260 or key in seen or JUNK.search(s):
             continue
         seen.add(key)
         facts = len(re.findall(r"\d|₹|%|\bper cent\b|\bcrore\b|\blakh\b", s))
