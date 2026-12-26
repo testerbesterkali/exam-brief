@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-26T03:07:15.215915+05:30",
+ "updated": "2026-12-26T10:16:02.373309+05:30",
  "items": [
   {
    "source": "The Hindu",
@@ -7,7 +7,7 @@
    "link": "https://www.thehindu.com/news/national/punjab/after-high-court-stay-on-women-assistance-scheme-punjab-cm-mann-says-he-would-pursue-legal-constitutional-route-to-restore-it/article71856572.ece",
    "when": "2026-12-25T22:37:27+05:30",
    "desc": "Assuring beneficiaries that they need not worry, the Chief Minister said he would pursue every possible legal and constitutional route",
-   "score": 121.1,
+   "score": 114.9,
    "topics": [
     "schemes"
    ],
@@ -20,20 +20,39 @@
    "angle": ""
   },
   {
-   "source": "The Hindu",
-   "title": "Anganwadi workers\u2019 demands will be examined in next Budget, says Karnataka Chief Minister D.K. Shivakumar",
-   "link": "https://www.thehindu.com/news/national/karnataka/anganwadi-workers-demands-will-be-examined-in-next-budget-says-karnataka-chief-minister-dk-shivakumar/article71856860.ece",
-   "when": "2026-12-25T20:46:59+05:30",
-   "desc": "He appeals to workers not to become instruments of political interests and end their protest; warns that continued absence from duty for 10 to 15 days could invite legal action.",
-   "score": 74.1,
+   "source": "BusinessLine",
+   "title": "Farmers\u2019 health Capital in MSP: The need for Budget 2027",
+   "link": "https://www.thehindubusinessline.com/economy/agri-business/farmers-health-capital-in-msp-the-need-for-budget-2027/article71856789.ece",
+   "when": "2026-12-26T09:35:21+05:30",
+   "desc": "Embedding farmers\u2019 health capital into CACP\u2019s A2+FL formula in Budget 2027 will finally align India\u2019s price policy with the biological reality of the farm",
+   "score": 98.5,
    "topics": [
-    "budget"
+    "budget",
+    "agri"
    ],
    "also": [],
    "bullets": [
-    "The Karnataka government will examine the demands of Anganwadi workers and helpers during the preparation of the next Budget, Chief Minister D.K. Shivakumar said on Friday (December 25, 2026).",
-    "According to him, the Centre currently contributes \u20b92,750 towards the monthly honorarium of an Anganwadi worker and \u20b91,350 for a helper.",
-    "Speaking to presspersons after meeting a delegation of Anganwadi workers and helpers, Mr. Shivakumar said the government was willing to hold further discussions with their representatives during the forthcoming pre-Budget consultations."
+    "Every sowing season, the Commission for Agricultural Costs and Prices (CACP) tabulates thousands of farm-level observations to recommend Minimum Support Prices (MSP) for 23 mandated crops, alongside the Fair and Remunerative Price (FRP) for sugarcane.",
+    "Embedding farmers\u2019 health capital into CACP\u2019s A2+FL formula in Budget 2027 will finally align India\u2019s price policy with the biological reality of the farm",
+    "Median out-of-pocket (OOP) medical expenditure stood at \u20b920,000 per season, pushing 40.7 per cent of households past the catastrophic health threshold (10 per cent or more of annual crop revenue) and forcing 60 per cent into emergency medical borrowing."
+   ],
+   "angle": ""
+  },
+  {
+   "source": "BusinessLine",
+   "title": "2026: A review of India\u2019s agricultural achievements, key industry developments, challenges and priorities for 2027",
+   "link": "https://www.thehindubusinessline.com/economy/agri-business/2026-a-review-of-indias-agricultural-achievements-key-industry-developments-challenges-and-priorities-for-2027/article71856759.ece",
+   "when": "2026-12-26T09:21:14+05:30",
+   "desc": "Agricultural progress should be measured not merely by what is sown or estimated mid-season, but by how much of the country\u2019s yield potential reaches the final harvest and how sustainably farmers earn from their land",
+   "score": 71.0,
+   "topics": [
+    "agri"
+   ],
+   "also": [],
+   "bullets": [
+    "India\u2019s agricultural story is routinely told through headline harvest numbers, yet a critical metric receives far less policy scrutiny: how much of a crop\u2019s genetic potential actually reaches the farmer\u2019s final harvest.",
+    "Final estimates for 2025-26 put foodgrain output at a record 378.54 million tonnes and oilseed production at 43.26 million tonnes.",
+    "Agricultural progress should be measured not merely by what is sown or estimated mid-season, but by how much of the country\u2019s yield potential reaches the final harvest and how sustainably farmers earn from their land"
    ],
    "angle": ""
   },
@@ -43,7 +62,7 @@
    "link": "https://www.thehindubusinessline.com/money-and-banking/icai-suggests-concessional-tax-regime-for-partnership-firms-llps-in-union-budget/article71856391.ece",
    "when": "2026-12-25T18:51:47+05:30",
    "desc": "ICAI says a concessional tax regime for partnership firms and LLPs, currently taxed at 30%, will boost MSME competitiveness, cash flow, and growth",
-   "score": 73.1,
+   "score": 69.2,
    "topics": [
     "budget"
    ],
@@ -57,19 +76,19 @@
   },
   {
    "source": "BusinessLine",
-   "title": "GST law amendment to validate bunched SCNs will remove ambiguity due to conflicting rulings: FM",
-   "link": "https://www.thehindubusinessline.com/economy/gst-law-amendment-to-validate-bunched-scns-will-remove-ambiguity-due-to-conflicting-rulings-fm/article71852438.ece",
-   "when": "2026-12-24T18:46:27+05:30",
-   "desc": "Sitharaman said each GST notice issued will be guided by the principle that no showcause notice will be issued under \u20b910,000",
-   "score": 60.1,
+   "title": "Beyond tariffs: India\u2018s next seafood revolution starts at the pond",
+   "link": "https://www.thehindubusinessline.com/economy/agri-business/beyond-tariffs-indias-next-seafood-revolution-starts-at-the-pond/article71856663.ece",
+   "when": "2026-12-26T08:50:55+05:30",
+   "desc": "The India\u2013US trade agreement reopens the world\u2018s largest seafood market. Whether India wins it will be decided not in Washington, but in two lakh shrimp ponds along our coast \u2014 and by the startups building the systems behind them",
+   "score": 57.7,
    "topics": [
-    "budget"
+    "trade"
    ],
    "also": [],
    "bullets": [
-    "Finance Minister Nirmala Sitharaman on Thursday said the amendment in GST law to validate bunched showcause notices issued by GST officers since July 1, 2017 is intended to remove ambiguity arising out of conflicting judicial verdicts.",
-    "Sitharaman said each GST notice issued will be guided by the principle that no showcause notice will be issued under \u20b910,000",
-    "While some high courts have ruled that the tax department re-issues separate notices for each financial year, other high courts have held in favour of GST authorities, by upholding bunched notices."
+    "India shipped $8.46 billion of seafood to the world in FY 2025-26 (MPEDA/PIB, June 2026).",
+    "Odisha\u2019s new Shrimp Mission \u2014 \u20b9459.5 crore, with a target of \u20b915,000 crore in exports and value-added products rising from 5 to 30 per cent of the basket \u2014 funds exactly these disciplines: digital farm registration, biosecurity, seed and feed quality, processing.",
+    "The United States imports roughly $24.9 billion of marine products a year; India\u2019s share of that is about $2.46 billion."
    ],
    "angle": ""
   },
@@ -79,7 +98,7 @@
    "link": "https://www.thehindubusinessline.com/money-and-banking/the-latest-home-loan-interest-rates-oct-30-2026/article64808517.ece",
    "when": "2026-12-25T19:00:11+05:30",
    "desc": "The Latest Home Loan Interest Rates: Oct 30, 2026",
-   "score": 51.7,
+   "score": 48.9,
    "topics": [
     "policy"
    ],
@@ -97,7 +116,7 @@
    "link": "https://www.thehindubusinessline.com/economy/indias-trade-agreements-open-new-export-opportunities-focus-shifts-to-implementation-in-2027/article71855618.ece",
    "when": "2026-12-25T10:36:41+05:30",
    "desc": "Preferential market access, zero-duty benefits and improved trade corridors could help Indian businesses expand exports and strengthen their global competitiveness",
-   "score": 51.6,
+   "score": 48.7,
    "topics": [
     "trade"
    ],
@@ -115,7 +134,7 @@
    "link": "https://www.thehindubusinessline.com/money-and-banking/expected-credit-loss-norm-may-prompt-banks-to-step-up-stressed-asset-sales/article71856414.ece",
    "when": "2026-12-25T18:55:14+05:30",
    "desc": "The framework could lead to the book value and intrinsic value of the underlying non-performing assets getting more aligned as risk-based pricing matures, leading to valuations turning more realistic",
-   "score": 45.0,
+   "score": 42.7,
    "topics": [
     "risk"
    ],
@@ -133,7 +152,7 @@
    "link": "https://www.thehindu.com/business/cabinet-approves-revamped-model-bilateral-investment-treaty-to-boost-foreign-investment/article71857377.ece",
    "when": "2026-12-25T23:06:19+05:30",
    "desc": "The revamped BIT will replace an older version approved by the Union Cabinet headed by Prime Minister Narendra Modi in 2015",
-   "score": 42.3,
+   "score": 40.1,
    "topics": [
     "external"
    ],
@@ -142,42 +161,6 @@
     "Delhi \u201cThe Union Cabinet has approved a revised model Bilateral Investment Treaty (BIT) aimed at making the framework more investor-friendly and attracting greater foreign capital,\u201d sources said.",
     "The revamped BIT will replace an older version approved by the Union Cabinet headed by Prime Minister Narendra Modi in 2015",
     "\u201cThe new BIT framework, approved by the Cabinet on Thursday (December 24, 2026), focusses on improving investor confidence by strengthening investment protections and shortening the time for dispute resolution,\u201d the sources said."
-   ],
-   "angle": ""
-  },
-  {
-   "source": "BusinessLine",
-   "title": "Centre eyes over \u20b935,000 cr forex savings, more than 1 lakh jobs through aircraft manufacturing push",
-   "link": "https://www.thehindubusinessline.com/economy/logistics/centre-eyes-over-35000-cr-forex-savings-more-than-1-lakh-jobs-through-aircraft-manufacturing-push/article71853361.ece",
-   "when": "2026-12-24T20:26:23+05:30",
-   "desc": "Proposed \u20b933,500-crore incentive scheme envisages over \u20b92 lakh crore GDP impact",
-   "score": 34.2,
-   "topics": [
-    "external"
-   ],
-   "also": [],
-   "bullets": [
-    "Delhi, Dec 24 The Centre\u2019s proposed scheme to incentivise the purchase of domestically manufactured aircraft is expected to result in massive foreign exchange savings as well as job generation, industry sources told businessline.",
-    "Proposed \u20b933,500-crore incentive scheme envisages over \u20b92 lakh crore GDP impact",
-    "As per initial estimates, the proposed scheme is expected to generate foreign exchange savings of over \u20b935,000 crore, create more than one lakh jobs and have a GDP impact in excess of Rs \u20b92 lakh crore."
-   ],
-   "angle": ""
-  },
-  {
-   "source": "BusinessLine",
-   "title": "India trims compliance for China-linked FDI under revised SOP but no free pass yet",
-   "link": "https://www.thehindubusinessline.com/economy/india-trims-compliance-for-china-linked-fdi-under-revised-sop-but-no-free-pass-yet/article71852559.ece",
-   "when": "2026-12-24T18:23:48+05:30",
-   "desc": "Doing away with several details relating to beneficial ownership, upstream shareholding and management control",
-   "score": 33.6,
-   "topics": [
-    "external"
-   ],
-   "also": [],
-   "bullets": [
-    "Delhi, December 24 The government has substantially eased disclosure requirements for foreign investments from entities linked to China and other countries sharing a land border with India, doing away with several details relating to beneficial ownership, upstream shareholding and management control.",
-    "The number of information items that Indian companies (receiving investments) and overseas investors are required to furnish has been reduced from 25 to 17 under a revised Standard Operating Procedure (SOP) issued by the Department for Promotion of Industry and Internal Trade (DPIIT) on December 18.",
-    "The curbs were introduced through Press Note 3 on April 17, 2020, to prevent opportunistic takeovers of Indian companies weakened by the Covid-19 pandemic."
    ],
    "angle": ""
   }
