@@ -1,13 +1,68 @@
 {
- "updated": "2026-12-28T10:27:21.026427+05:30",
+ "updated": "2026-12-28T20:13:02.164876+05:30",
  "items": [
+  {
+   "source": "The Hindu",
+   "title": "18 airports developed under UDAN scheme have no scheduled flights: Government",
+   "link": "https://www.thehindu.com/news/national/18-airports-developed-under-udan-scheme-have-no-scheduled-flights-government/article71865345.ece",
+   "when": "2026-12-28T19:48:04+05:30",
+   "desc": "Minister of State for Civil Aviation Murlidhar Mohol puts the cost of reviving 16 out of 18 airports at \u20b9707 crore",
+   "score": 124.6,
+   "topics": [
+    "schemes"
+   ],
+   "also": [],
+   "bullets": [
+    "NEW DELHI Eighteen airports developed at a cost of at least \u20b9707 crore and made operational under the UDAN regional connectivity scheme currently have no scheduled flights, the government informed Parliament.",
+    "Minister of State for Civil Aviation Murlidhar Mohol puts the cost of reviving 16 out of 18 airports at \u20b9707 crore",
+    "The scheme offers subsidised air travel at a cost of \u20b92,500 per hour of travel for which the government offers winning bidders a subsidy or viability gap funding."
+   ],
+   "angle": ""
+  },
+  {
+   "source": "RBI",
+   "title": "Conversion/Switch of State Government Securities",
+   "link": "https://www.rbi.org.in/scripts/BS_PressReleaseDisplay.aspx?prid=64270",
+   "when": "2026-12-28T17:40:00+05:30",
+   "desc": "The following State Governments have announced the conversion/switch of their securities through auction for an aggregate amount of \u20b914,050 crore (face value). The security-wise details of the conversion/switch are given as under: Date of Auction Source Securities Amount (FV) of Source Securities (in \u20b9 crore) Destination Securities December 31, 2026 (Thursday) 7.6% Andhra Pradesh SDL 2027 (maturing on Apr 26, 2027) 1,000 7.68% Andhra Pradesh SGS 2051 (maturing on Jul 29, 2051) 7.54% Andhra Pradesh SGS 2029 (maturing on Jan 11, 2029) 1,000 7.51% Andhra Pradesh SGS 2036 (maturing on Jul 15, 2036) 7.61% Assam SDL 2027 (maturing on Oct 25, 2027) 500 8.15% Assam SGS 2035 (maturing on Oct 28, 2035) 7.97% Assam SDL 2028 (maturing on Apr 11, 2028) 500 7.87% Assam SGS 2046 (maturing on Feb 11, 2046) 8.05% Bihar SDL 2028 (maturing on Feb 14, 2028) 1,000 8.1% Bihar SGS 2044 (maturing on Nov 11, 204",
+   "score": 97.5,
+   "topics": [
+    "markets"
+   ],
+   "also": [],
+   "bullets": [
+    "The following State Governments have announced the conversion/switch of their securities through auction for an aggregate amount of \u20b914,050 crore (face value).",
+    "Bids for the auction should be submitted in electronic format on the e-Kuber platform on December 31, 2026 (Thursday) between 10:30 AM and 11:30 AM.",
+    "Minimum bid size would be \u20b910,000 and in multiples of \u20b910,000 thereafter."
+   ],
+   "angle": ""
+  },
+  {
+   "source": "RBI",
+   "title": "Reserve Bank of India imposes monetary penalty on Allahabad District Co-operative Bank Ltd., Uttar Pradesh",
+   "link": "https://www.rbi.org.in/scripts/BS_PressReleaseDisplay.aspx?prid=64269",
+   "when": "2026-12-28T17:35:00+05:30",
+   "desc": "The Reserve Bank of India (RBI) has, by an order dated December 24, 2026, imposed a monetary penalty of \u20b95.05 lakh (Rupees Five Lakh Five Thousand only) on Allahabad District Co-operative Bank Ltd., Uttar Pradesh (the bank) for contravention of provisions of Section 26A read with Section 56 of the Banking Regulation Act, 1949 (BR Act) and for non-compliance with certain directions issued by RBI on 'Credit Information Reporting\u2019. This penalty has been imposed in exercise of powers conferred on RBI under the provisions of Section 47A(1)(c) read with Sections 46(4)(i) and 56 of the BR Act and Section 25(1)(iii) read with Section 23(4) of Credit Information Companies (Regulation) Act, 2005. The Statutory Inspection of the bank was conducted by National Bank for Agriculture and Rural Development (NABARD) with reference to its financial position as on March 31, 2026. Based on supervisory findi",
+   "score": 91.6,
+   "topics": [
+    "banking",
+    "agri"
+   ],
+   "also": [],
+   "bullets": [
+    "The Statutory Inspection of the bank was conducted by National Bank for Agriculture and Rural Development (NABARD) with reference to its financial position as on March 31, 2026.",
+    "The action is based on deficiencies in statutory compliance and is not intended to pronounce upon the validity of any transaction or agreement entered into by the bank with its customers.",
+    "Further, imposition of monetary penalty is without prejudice to any other action that may be initiated by RBI against the bank."
+   ],
+   "angle": ""
+  },
   {
    "source": "Mint",
    "title": "Budget may boost funds for ministries key to poverty reduction",
    "link": "https://www.livemint.com/economy/union-budget-fy28-poverty-reduction-ministries-welfare-schemes-india-11798353519347.html",
    "when": "2026-12-28T06:05:03+05:30",
    "desc": "The proposed increases aim to protect gains in poverty reduction, livelihood generation and access to basic services, and prevent vulnerable households from slipping back into poverty",
-   "score": 96.5,
+   "score": 89.8,
    "topics": [
     "budget",
     "social"
@@ -20,12 +75,325 @@
    "angle": ""
   },
   {
+   "source": "BusinessLine",
+   "title": "Digital lending app complaints rise to 8,936 till November, eight NBFCs lose licences: FM",
+   "link": "https://www.thehindubusinessline.com/money-and-banking/digital-lending-app-complaints-rise-to-8936-till-november-eight-nbfcs-lose-licences-fm/article71864368.ece",
+   "when": "2026-12-28T13:28:43+05:30",
+   "desc": "The number of complaints received through the RBI's Sachet portal stood at 3,965 in 2024\u201325 and 2,298 in 2025\u201326, before increasing to 8,936 between April and November 2026",
+   "score": 86.5,
+   "topics": [
+    "digital",
+    "banking"
+   ],
+   "also": [
+    "Economic Times"
+   ],
+   "bullets": [
+    "Complaints against digital lending applications have risen sharply to 8,936 in the current financial year up to November, prompting action against lenders and closer coordination between the government and the Reserve Bank of India (RBI), Finance Minister Nirmala Sitharaman told the Lok Sabha.",
+    "The number of complaints received through the RBI's Sachet portal stood at 3,965 in 2024\u201325 and 2,298 in 2025\u201326, before increasing to 8,936 between April and November 2026",
+    "According to the Ministry of Home Affairs, 674 fraudulent loan applications had been blocked up to November 30, 2026."
+   ],
+   "angle": ""
+  },
+  {
+   "source": "BusinessLine",
+   "title": "Weak demand, rise in imports to keep pulses price under check despite dip in rabi sowing",
+   "link": "https://www.thehindubusinessline.com/economy/agri-business/weak-demand-rise-in-imports-to-keep-pulses-price-under-check-despite-dip-in-rabi-sowing/article71864108.ece",
+   "when": "2026-12-28T12:44:54+05:30",
+   "desc": "The IPGA in its weekly update citing trade sources said the prices of both imported and domestic tur remained weak during the week ending Dec 26 on increased selling pressure",
+   "score": 84.4,
+   "topics": [
+    "agri",
+    "trade"
+   ],
+   "also": [],
+   "bullets": [
+    "Rising imports coupled with sluggish demand due to improving availability of vegetables and cheaper substitutes are seen keeping the prices of pulses such as tur dal, urad dal and chana dal under check.",
+    "Chana sowing in the ongoing rabi cropping season has declined by 18 per cent to 75.58 lakh hectares as of December 25, compared with 92.32 lakh hectares last year, raising concerns over upcoming production and yields, IPGA said.",
+    "Rabi sowing of urad was down by 10 per cent till Dec 25 at 3.28 lakh hectares (lh) over corresponding last year\u2019s 3.65 lh."
+   ],
+   "angle": ""
+  },
+  {
+   "source": "The Hindu",
+   "title": "CM Joseph Vijay to lead all-party T.N. delegation to meet PM on Mekedatu dam issue",
+   "link": "https://www.thehindu.com/news/national/tamil-nadu/cm-joseph-vijay-to-lead-all-party-tn-delegation-to-meet-pm-on-mekedatu-dam-issue/article71865503.ece",
+   "when": "2026-12-28T19:29:06+05:30",
+   "desc": "The all-party meeting urged the Union government not to allow Karnataka to conduct any survey or undertake steps towards constructing a dam at Mekedatu without the consent of the Cauvery riparian States",
+   "score": 83.9,
+   "topics": [
+    "management"
+   ],
+   "also": [],
+   "bullets": [
+    "An all-party meeting convened by the Tamil Nadu government on Monday (December 28, 2026) urged the Union government not to grant approval to any project proposed by the Karnataka government without obtaining the consent of the other Cauvery riparian States.",
+    "The all-party meeting urged the Union government not to allow Karnataka to conduct any survey or undertake steps towards constructing a dam at Mekedatu without the consent of the Cauvery riparian States",
+    "A delegation comprising members of the Tamil Nadu Legislative Assembly, led by Chief Minister C. Joseph Vijay, will meet Prime Minister Narendra Modi to present the State\u2019s demands, it was decided."
+   ],
+   "angle": ""
+  },
+  {
+   "source": "The Hindu",
+   "title": "Drought, rising power consumption push Karnataka\u2019s farm subsidy bill to record \u20b933,800 crore",
+   "link": "https://www.thehindu.com/news/national/karnataka/drought-rising-power-consumption-push-karnatakas-farm-subsidy-bill-to-record-33800-crore/article71865007.ece",
+   "when": "2026-12-28T19:19:18+05:30",
+   "desc": "Official sources say that this is the highest amount recorded to cover the subsidy for agricultural pumpsets",
+   "score": 77.0,
+   "topics": [
+    "budget"
+   ],
+   "also": [],
+   "bullets": [
+    "The Energy Department has written to the Finance Department requesting to allocate an additional amount of \u20b910,800 crore as a subsidy to cover free electricity provided to 36 lakh IP pumpsets across the State for the year 2026-27.",
+    "Correspondingly, the subsidy bill has also only been going up \u2013 from \u20b917,307.43 crore in 2023-24 to \u20b933,800 crore, including the demand for additional subsidy, for 2026-27.",
+    "Around 99,500 new pumpsets were added to the list in 2025, while 52,844 pumpsets were added in 2024 in comparison to 2023."
+   ],
+   "angle": ""
+  },
+  {
+   "source": "The Hindu",
+   "title": "Parliament approves 3 GST amendment bills",
+   "link": "https://www.thehindu.com/news/national/parliament-approves-3-gst-amendment-bills/article71865179.ece",
+   "when": "2026-12-28T19:10:19+05:30",
+   "desc": "Replying to a discussion on the bills in the Rajya Sabha, Finance Minister Nirmala Sitharaman said the three GST amendment bills will benefit consumers and businesses, particularly MSMEs",
+   "score": 76.9,
+   "topics": [
+    "budget"
+   ],
+   "also": [],
+   "bullets": [
+    "The changes in CGST and UT GST laws will be effective from April 1, 2027, while those in the IGST law will come into effect on January 1, 2027.",
+    "The average monthly GST collections have risen to \u20b91.85 lakh crore in 2025-26 from \u20b989,000 crore in 2017-18, the finance minister highlighted.",
+    "Replying to a discussion on the bills in the Rajya Sabha, Finance Minister Nirmala Sitharaman said the three GST amendment bills will benefit consumers and businesses, particularly MSMEs"
+   ],
+   "angle": ""
+  },
+  {
+   "source": "BusinessLine",
+   "title": "IEEMA seeks \u20b925,000-crore national mission for electrical equipment sector in Union Budget",
+   "link": "https://www.thehindubusinessline.com/economy/ieema-seeks-25000-crore-national-mission-for-electrical-equipment-sector-in-union-budget/article71864911.ece",
+   "when": "2026-12-28T17:31:10+05:30",
+   "desc": "The Indian Electrical and Electronics Manufacturers' Association (IEEMA), in its pre-budget submission, has set a target of $200-235 billion in annual production and $60-75 billion in annual export by 2035",
+   "score": 76.0,
+   "topics": [
+    "budget"
+   ],
+   "also": [],
+   "bullets": [
+    "Industry body IEEMA on Monday urged the government to recognise electrical equipment manufacturing as a strategic national industry in the Union Budget 2027-28 and launch a national mission for the sector with an initial outlay of \u20b925,000 crore over five years.",
+    "The ECMS outlay went up to \u20b940,000 crore in the Union Budget 2026-27 from \u20b922,919 crore earlier.",
+    "The Indian Electrical and Electronics Manufacturers' Association (IEEMA), in its pre-budget submission, has set a target of $200-235 billion in annual production and $60-75 billion in annual export by 2035"
+   ],
+   "angle": ""
+  },
+  {
+   "source": "RBI",
+   "title": "Directions under Section 35A read with Section 56 of the Banking Regulation Act, 1949 - Innovative Co-operative Urban Bank Limited, New Delhi - Extension of Period",
+   "link": "https://www.rbi.org.in/scripts/BS_PressReleaseDisplay.aspx?prid=64262",
+   "when": "2026-12-28T15:55:00+05:30",
+   "desc": "The Reserve Bank of India issued Directions under Section 35A read with Section 56 of the Banking Regulation Act, 1949 to Innovative Co-operative Urban Bank Limited, New Delhi vide Directive No. DEL.DOS.EXG_SSM.No.S143/12-10-005/2025-2026 dated July 03, 2025 for a period of 06 months from close of business on July 04, 2025 up to close of business on January 04, 2026, which was last extended vide Directive No. DOR.MON.D-40/12.28.123/2026-27 dated September 28, 2026. The Reserve Bank of India is satisfied that in the public interest, it is necessary to further extend the period of operation of the Directive beyond close of business on January 04, 2027. 2. Accordingly, the Reserve Bank of India, in the exercise of powers vested in it under sub-section (1) of Section 35A read with Section 56 of the Banking Regulation Act, 1949, hereby extends the Directive for a further period of 03 months f",
+   "score": 73.9,
+   "topics": [
+    "banking"
+   ],
+   "also": [],
+   "bullets": [
+    "The Reserve Bank of India is satisfied that in the public interest, it is necessary to further extend the period of operation of the Directive beyond close of business on January 04, 2027.",
+    "Accordingly, the Reserve Bank of India, in the exercise of powers vested in it under sub-section (1) of Section 35A read with Section 56 of the Banking Regulation Act, 1949, hereby extends the Directive for a further period of 03 months f",
+    "The aforesaid extension by the Reserve Bank of India should not per-se be construed to imply that the Reserve Bank of India is satisfied with the financial position of the bank."
+   ],
+   "angle": ""
+  },
+  {
+   "source": "RBI",
+   "title": "RBI releases \u2018Statistical Tables Relating to Banks in India: 2025-26\u2019",
+   "link": "https://www.rbi.org.in/scripts/BS_PressReleaseDisplay.aspx?prid=64264",
+   "when": "2026-12-28T17:15:00+05:30",
+   "desc": "Today, the Reserve Bank of India released its annual web publication entitled \u2018 Statistical Tables Relating to Banks in India: 2025-26 \u2019 covering the activities of the Indian banking sector. 2. The publication presents entity-wise information on major items of liabilities and assets along with their maturity profile; income and expenses; select financial ratios; capital to risk weighted asset ratios (CRARs); number of employees; movement of non-performing assets (NPAs); exposure to sensitive sectors and contingent liabilities of scheduled commercial banks (excluding regional rural banks). In addition, details of priority sector advances, unclaimed deposits of scheduled commercial banks, and state wise distribution of consolidated balance sheet of rural co-operative banks are also presented 1 . 3. The publication can be accessed on the RBI\u2019s Database on Indian Economy (DBIE) ( https://dat",
+   "score": 73.2,
+   "topics": [
+    "banking",
+    "risk"
+   ],
+   "also": [],
+   "bullets": [
+    "Today, the Reserve Bank of India released its annual web publication entitled \u2018 Statistical Tables Relating to Banks in India: 2025-26 \u2019 covering the activities of the Indian banking sector.",
+    "In addition, details of priority sector advances, unclaimed deposits of scheduled commercial banks, and state wise distribution of consolidated balance sheet of rural co-operative banks are also presented 1 .",
+    "1 The main points of these data are covered in the \u2018 Report on Trend and Progress of Banking in India 2025-26 \u2019 which is being released simultaneously"
+   ],
+   "angle": ""
+  },
+  {
+   "source": "The Hindu",
+   "title": "CM Naidu calls for comprehensive report on crop losses caused by El-Nino and cyclones in Andhra Pradesh",
+   "link": "https://www.thehindu.com/news/national/andhra-pradesh/cm-naidu-calls-for-comprehensive-report-on-crop-losses-caused-by-el-nino-and-cyclones-in-andhra-pradesh/article71865158.ece",
+   "when": "2026-12-28T19:20:14+05:30",
+   "desc": "The government will extend financial assistance under Annadata Sukhibhava scheme, apart from paying input subsidies and insurance, and helping farmers in paddy procurement, says Naidu",
+   "score": 71.1,
+   "topics": [
+    "agri"
+   ],
+   "also": [],
+   "bullets": [
+    "Pradesh Chief Minister N. Chandrababu Naidu has directed the Agriculture Department to submit a comprehensive report on the loss incurred by farmers during the Kharif-2026 season due to drought caused by the super El Ni\u00f1o and back-to- back cyclones, to expedite input subsidy and crop insurance payouts.",
+    "Officials informed the Chief Minister that 15,29,219 farmers in 25 districts have lost their crops due to the El Ni\u00f1o - induced drought and two cyclones while the crops in approximately 11,82,499 hectares were damaged.",
+    "A total of 15.30 lakh farmers \u201414.11 lakh farmers pursuing agriculture and 1.19 lakh farmers practising horticulture\u2014 suffered crop losses, for which insurance was to be paid under the Pradhan Mantri Fasal Bima Yojana and the Weather-Based Crop Insurance Scheme."
+   ],
+   "angle": ""
+  },
+  {
+   "source": "BusinessLine",
+   "title": "Vedanta Group extended its agri and rural livelihood initiatives to over 60,000 farmers in FY26",
+   "link": "https://www.thehindubusinessline.com/economy/agri-business/vedanta-group-extended-its-agri-and-rural-livelihood-initiatives-to-over-60000-farmers-in-fy26/article71865542.ece",
+   "when": "2026-12-28T19:24:26+05:30",
+   "desc": "A company statement says the initiatives focused on strengthening rural incomes and improving agricultural productivity",
+   "score": 71.1,
+   "topics": [
+    "agri"
+   ],
+   "also": [],
+   "bullets": [
+    "The Vedanta Group reached over 60,000 farmers in FY26 across India through its agricultural and rural livelihood initiatives.",
+    "A company statement says the initiatives focused on strengthening rural incomes and improving agricultural productivity",
+    "In FY26, the annual farmer incomes increased by 46.8 per cent compared with FY22."
+   ],
+   "angle": ""
+  },
+  {
+   "source": "The Hindu",
+   "title": "Karnataka Chief Minister rules out release of water for irrigation",
+   "link": "https://www.thehindu.com/news/national/karnataka/karnataka-chief-minister-rules-out-release-of-water-for-irrigation/article71864838.ece",
+   "when": "2026-12-28T18:55:46+05:30",
+   "desc": "",
+   "score": 70.9,
+   "topics": [
+    "agri"
+   ],
+   "also": [],
+   "bullets": [
+    "Chief Minister D.K. Shivakumar has ruled out releasing water for irrigation in view of the severe drought prevailing across the State.",
+    "Pointing out that farmers in Belagavi and Raichur had voluntarily decided against operating their borewells, Mr. Shivakumar said he would ask the Ministers in charge of the other districts to encourage a similar approach.",
+    "Accusing the Centre of failing to release drought relief funds to Karnataka despite the hardships faced by farmers, the Chief Minister said he had sought appointments with Prime Minister Narendra Modi, Union Home Minister Amit Shah and other leaders but was yet to get an opportunity to meet them."
+   ],
+   "angle": ""
+  },
+  {
+   "source": "BusinessLine",
+   "title": "Farmers shift to best suited crops amid water scarcity",
+   "link": "https://www.thehindubusinessline.com/economy/agri-business/farmers-shift-to-best-suited-crops-amid-water-scarcity/article71865297.ece",
+   "when": "2026-12-28T19:01:10+05:30",
+   "desc": "Amid 31 per cent rainfall deficit across the country, the government is confident of minimal impact on Rabi crops betting on higher yield in the main winter crops growing states",
+   "score": 70.9,
+   "topics": [
+    "agri"
+   ],
+   "also": [],
+   "bullets": [
+    "Anticipating the water scarcity Vare has sown wheat only in 1 acre for his own consumption requirement whereas he used to grow the winter cereal in 5-6 acres in any normal year.",
+    "Amid 31 per cent rainfall deficit across the country, the government is confident of minimal impact on Rabi crops betting on higher yield in the main winter crops growing states",
+    "According to official data, as many as 16 out of 173 reservoirs (including tiny check dams) have no water while another 49 have less than 40 per cent of their capacity."
+   ],
+   "angle": ""
+  },
+  {
+   "source": "BusinessLine",
+   "title": "India\u2019s rabi sowing tops 90% of normal area, even as wheat acreage trails by 10%",
+   "link": "https://www.thehindubusinessline.com/economy/agri-business/indias-rabi-sowing-tops-90-of-normal-area-even-as-wheat-acreage-trails-by-10/article71865043.ece",
+   "when": "2026-12-28T18:34:24+05:30",
+   "desc": "Oilseeds emerge as the standout performer of the week, while the deficit in nutri-cereals narrows and paddy acreage lags",
+   "score": 70.7,
+   "topics": [
+    "agri"
+   ],
+   "also": [],
+   "bullets": [
+    "Delhi, December 28 The overall area sown under rabi crops across the country has crossed 90 per cent of the normal area, even as the acreage deficit in key winter cereal wheat widened over the past week.",
+    "According to data from the Union Agriculture Ministry, the total area sown under rabi crops reached 582.53 lakh hectares (lh) as of December 25, accounting for 90.3 per cent of the normal area of 645.15 lh.",
+    "Farmers added 28.47 lh to the total acreage during the week ended December 25, taking it up from 554.06 lh on December 18."
+   ],
+   "angle": ""
+  },
+  {
+   "source": "The Hindu",
+   "title": "Saraswat Bank\u2019s digital banking services likely to be restored by December 28 evening",
+   "link": "https://www.thehindu.com/business/saraswat-banks-digital-banking-services-likely-to-be-restored-by-monday-evening/article71864217.ece",
+   "when": "2026-12-28T18:07:37+05:30",
+   "desc": "The bank had suspended online and mobile banking services as a precautionary measure after detecting a cyber incident; it says no customers have been affected",
+   "score": 70.5,
+   "topics": [
+    "digital"
+   ],
+   "also": [
+    "BusinessLine"
+   ],
+   "bullets": [
+    "Bank\u2019s digital banking channels are most likely to become operational by Monday (December 28, 2026) evening, a senior official said.",
+    "The online banking channels, including mobile and internet banking, were shut down as a precautionary measure following the detection of a cyber incident, the country\u2019s largest urban cooperative bank disclosed on Sunday (December 27, 2026).",
+    "The bank had suspended online and mobile banking services as a precautionary measure after detecting a cyber incident; it says no customers have been affected"
+   ],
+   "angle": ""
+  },
+  {
+   "source": "BusinessLine",
+   "title": "ASSOCHAM urges RBI, govt, banks to unite on banking cybersecurity",
+   "link": "https://www.thehindubusinessline.com/money-and-banking/assocham-urges-rbi-govt-banks-to-unite-on-banking-cybersecurity/article71864530.ece",
+   "when": "2026-12-28T16:11:43+05:30",
+   "desc": "ASSOCHAM urged banks, the RBI, and the government to strengthen cybersecurity, protect customers, and bolster confidence in digital finance",
+   "score": 69.5,
+   "topics": [
+    "digital"
+   ],
+   "also": [],
+   "bullets": [
+    "Customer protection, swift recovery of fraudulent transactions and uninterrupted banking services must remain the foremost priorities in the wake of cyber-related incidents reported by nine Indian banks since December 14, industry body ASSOCHAM said on Monday.",
+    "ASSOCHAM urged banks, the RBI, and the government to strengthen cybersecurity, protect customers, and bolster confidence in digital finance",
+    "According to ASSOCHAM, the chamber called for coordinated action by banks, the Reserve Bank of India (RBI) and the government to strengthen the banking cybersecurity framework, safeguard customers and reinforce confidence in digital financial services."
+   ],
+   "angle": ""
+  },
+  {
+   "source": "BusinessLine",
+   "title": "Police arrest couple in Bank of Maharashtra cyberattack; recover \u20b922 crore of \u20b992 crore stolen",
+   "link": "https://www.thehindubusinessline.com/news/police-arrest-couple-in-bank-of-maharashtra-cyberattack-recover-22-crore-of-92-crore-stolen/article71864244.ece",
+   "when": "2026-12-28T12:36:14+05:30",
+   "desc": "Multiple lenders including Axis Bank and Saraswat Bank report cybersecurity incidents in past two weeks; BCCI account fully reversed",
+   "score": 67.7,
+   "topics": [
+    "digital"
+   ],
+   "also": [],
+   "bullets": [
+    "Indian police have made arrests in connection with a cyberattack on state-run Bank of Maharashtra, one of several recent cybersecurity incidents at the nation\u2019s lenders that underscore the challenges of securing India\u2019s increasingly digital financial system.",
+    "A married couple, Shruti and Mayur Bafna, was arrested for allegedly withdrawing \u20b91.3 crore ($139,210) in funds suspected to be linked to the cyberattack, Pune Police Commissioner Amitesh Kumar told Bloomberg News.",
+    "Police are questioning 25 to 28 people and have recovered \u20b922 crore of the estimated \u20b992 crore stolen, he said."
+   ],
+   "angle": ""
+  },
+  {
+   "source": "The Hindu",
+   "title": "Axis Bank detects cybersecurity incident, shares slip 1%",
+   "link": "https://www.thehindu.com/business/Industry/axis-bank-says-it-detected-cybersecurity-incident-but-no-impact-on-operations/article71862963.ece",
+   "when": "2026-12-28T11:14:57+05:30",
+   "desc": "Saraswat Co-operative Bank also reports cyberattack, suspends digital operations",
+   "score": 67.0,
+   "topics": [
+    "digital"
+   ],
+   "also": [],
+   "bullets": [
+    "Shares of Axis Bank, India\u2019s third-largest private bank, were down 1% in early trade on Monday (December 28, 2026) following reports of a cyber fraud.",
+    "Saraswat Co-operative Bank also reports cyberattack, suspends digital operations",
+    "The bank informed the exchanges on Sunday (December 27) that a cybersecurity incident had taken place and that a detailed investigation was underway."
+   ],
+   "angle": ""
+  },
+  {
    "source": "The Hindu",
    "title": "Electrolux says cyberattack on Australian online stores may impact 18,000 customers",
    "link": "https://www.thehindu.com/sci-tech/technology/electrolux-says-cyberattack-on-australian-online-stores-may-impact-18000-customers/article71863867.ece",
    "when": "2026-12-28T09:51:51+05:30",
    "desc": "Electrolux \u200csaid the script redirected customers to an unauthorised form that asked for information",
-   "score": 71.2,
+   "score": 66.4,
    "topics": [
     "digital"
    ],
@@ -38,32 +406,12 @@
    "angle": ""
   },
   {
-   "source": "BusinessLine",
-   "title": "Axis Bank detects cybersecurity incident, says banking services remain unaffected",
-   "link": "https://www.thehindubusinessline.com/money-and-banking/axis-bank-detects-cybersecurity-incident-says-banking-services-remain-unaffected/article71863876.ece",
-   "when": "2026-12-28T09:45:56+05:30",
-   "desc": "Mahindra Bank on December 14 temporarily suspended certain digital banking services after detecting suspicious activity in parts of its cloud infrastructure",
-   "score": 71.2,
-   "topics": [
-    "digital"
-   ],
-   "also": [
-    "The Hindu"
-   ],
-   "bullets": [
-    "Bank on Sunday disclosed that it had detected a cybersecurity incident, making it the latest major private sector lender to report such an incident amid a spate of cyberattacks targeting Indian financial institutions in recent weeks.",
-    "Mahindra Bank on December 14 temporarily suspended certain digital banking services after detecting suspicious activity in parts of its cloud infrastructure",
-    "Punjab & Sind Bank subsequently reported an attempted cybersecurity incident on December 22, saying its preliminary assessment had not identified any financial loss to the bank or its customers."
-   ],
-   "angle": ""
-  },
-  {
    "source": "Mint",
    "title": "Budget Expectation 2027: CII seeks faster tax dispute resolution and simpler TDS rates",
    "link": "https://www.livemint.com/economy/budget-expectation-2027-cii-seeks-faster-tax-dispute-resolution-and-simpler-tds-rates-11798385238307.html",
    "when": "2026-12-27T21:07:34+05:30",
    "desc": "Ahead of the Union Budget 2027-28, CII has urged the government to simplify TDS rates and speed up tax dispute resolution. The proposals aim to reduce compliance work, improve certainty and make tax rules easier for businesses.",
-   "score": 70.3,
+   "score": 65.1,
    "topics": [
     "budget"
    ],
@@ -76,30 +424,12 @@
    "angle": ""
   },
   {
-   "source": "The Hindu",
-   "title": "Nature enthusiasts explore biodiversity at Narsingi",
-   "link": "https://www.thehindu.com/news/national/telangana/nature-enthusiasts-explore-biodiversity-at-narsingi/article71862046.ece",
-   "when": "2026-12-28T05:57:50+05:30",
-   "desc": "",
-   "score": 66.6,
-   "topics": [
-    "climate"
-   ],
-   "also": [],
-   "bullets": [
-    "The Telangana Tourism Development Corporation (TGTDC) organised a nature walk at Narsingi, Hyderabad, to promote birdwatching and environmental awareness among the public.",
-    "Around 20 birdwatchers and nature enthusiasts from different parts of the city participated in the programme.",
-    "Experts guided the participants on identifying bird species through their physical features and calls with the help of pocket field guides."
-   ],
-   "angle": ""
-  },
-  {
    "source": "BusinessLine",
    "title": "Inflation, forex reserve pressures to test RBI in 2027, say experts",
    "link": "https://www.thehindubusinessline.com/money-and-banking/inflation-forex-reserve-pressures-to-test-rbi-in-2027-say-experts/article71862159.ece",
    "when": "2026-12-27T20:23:15+05:30",
    "desc": "A key challenge will be preventing rising food prices from spilling over into broader inflation without unduly constraining economic growth",
-   "score": 66.5,
+   "score": 61.5,
    "topics": [
     "prices",
     "external"
@@ -114,19 +444,19 @@
   },
   {
    "source": "The Hindu",
-   "title": "7 preferred paddy varieties fetch farmers \u20b93,183 crore additional income: Tummala",
-   "link": "https://www.thehindu.com/news/national/telangana/7-preferred-paddy-varieties-fetch-farmers-3183-crore-additional-income-tummala/article71862721.ece",
-   "when": "2026-12-27T22:05:43+05:30",
-   "desc": "",
-   "score": 65.4,
+   "title": "CPI(M) urges Karnataka government to hold public consultation before developing two islands on Phalguni river for tourism purposes",
+   "link": "https://www.thehindu.com/news/cities/Mangalore/cpim-urges-karnataka-government-to-hold-public-consultation-before-developing-two-islands-on-phalguni-river-for-tourism-purposes/article71864860.ece",
+   "when": "2026-12-28T18:42:52+05:30",
+   "desc": "Karnataka Maritime Board has invited tenders for developing the North and South islands on the river for tourism purposes",
+   "score": 60.0,
    "topics": [
-    "agri"
+    "prices"
    ],
    "also": [],
    "bullets": [
-    "Minister Tummala Nageswara Rao said that the government\u2019s decision to promote seven market-preferred paddy varieties has generated an additional \u20b93,183 crore income for farmers during the current season.",
-    "Popular varieties such as JSR, HMT and RNR had fetched up to \u20b94,000 per quintal, he said, adding that farmers were calling them \u2018Bonus Vadlu\u2019.",
-    "The initiative had also resulted in savings of approximately \u20b91,400 crore for the government in paddy procurement expenditure compared to the previous Kharif season, he claimed."
+    "Kannada unit of the Communist Party of India (Marxist) has said that the State government should not go ahead with the development of two islands on the Phalguni river (popularly called Gurupura river) in Mangaluru for tourism purposes without holding a public consultation.",
+    "Karnataka Maritime Board has invited tenders for developing the North and South islands on the river for tourism purposes",
+    "Mr. Katipalla said the two islands in question on the river fall within a highly sensitive zone under Coastal Regulation Zone (CRZ) norms."
    ],
    "angle": ""
   },
@@ -136,7 +466,7 @@
    "link": "https://www.thehindubusinessline.com/economy/agri-business/the-role-of-ai-and-data-analytics-in-building-a-smarter-and-more-connected-agricultural-ecosystem/article71859129.ece",
    "when": "2026-12-27T19:29:48+05:30",
    "desc": "An integrated platform that brings traceability, product authentication, loyalty and AI-powered analytics together can give manufacturers a sharper read of their markets, help channel partners operate with fewer surprises and give farmers greater confidence in what they buy",
-   "score": 64.1,
+   "score": 59.2,
    "topics": [
     "agri"
    ],
@@ -149,20 +479,57 @@
    "angle": ""
   },
   {
-   "source": "The Hindu",
-   "title": "CPI(M) wants T.N. govt. to cancel Vettri Thiruvizha, says holding festival amid drought is inappropriate",
-   "link": "https://www.thehindu.com/news/national/tamil-nadu/cpim-wants-tn-govt-to-cancel-vettri-thiruvizha-says-holding-festival-amid-drought-is-inappropriate/article71861889.ece",
-   "when": "2026-12-27T23:03:34+05:30",
-   "desc": "",
-   "score": 55.8,
+   "source": "BusinessLine",
+   "title": "India's GDP growth to slow to 7% in Q4 FY27, inflation seen at 5.9%: FICCI Survey",
+   "link": "https://www.thehindubusinessline.com/economy/indias-gdp-growth-to-slow-to-7-in-q4-fy27-inflation-seen-at-59-ficci-survey/article71864439.ece",
+   "when": "2026-12-28T15:32:28+05:30",
+   "desc": "The survey forecasts India\u2019s real GDP growth at 7.5% for FY2026-27, with a median projection of 7.3% in Oct-Dec 2026 and 7% in Q4",
+   "score": 58.7,
    "topics": [
     "prices"
    ],
+   "also": [
+    "Economic Times"
+   ],
+   "bullets": [
+    "India's economic growth is expected to moderate to 7 per cent in the January-March quarter of FY2026-27, while retail inflation is projected at 5.9 per cent, according to the latest Economic Outlook Survey by industry body FICCI.",
+    "The survey forecasts India\u2019s real GDP growth at 7.5% for FY2026-27, with a median projection of 7.3% in Oct-Dec 2026 and 7% in Q4",
+    "The survey has projected India's real gross domestic product (GDP) growth at 7.5 per cent for the full financial year 2026-27, with the median forecast placing growth at 7.3 per cent in the October-December quarter before moderating to 7 per cent in the final quarter."
+   ],
+   "angle": ""
+  },
+  {
+   "source": "Economic Times",
+   "title": "Donald Trump threw tariffs, visa hurdles and tantrums at India. Then came the trade deal",
+   "link": "https://economictimes.indiatimes.com/news/economy/foreign-trade/donald-trump-threw-tariffs-visa-hurdles-and-tantrums-at-india-then-came-the-trade-deal/articleshow/137099655.cms",
+   "when": "2026-12-28T12:09:12+05:30",
+   "desc": "India-US relations witnessed a turbulent 2026, marked by trade tensions, US tariffs, H-1B visa restrictions and anti-India rhetoric before President Donald Trump and Prime Minister Narendra Modi announced substantial progress on an interim trade agreement. The breakthrough offered a reset in bilateral ties, with both countries targeting $500 billion in annual trade by 2030, despite lingering strategic differences and political challenges.",
+   "score": 55.0,
+   "topics": [
+    "trade"
+   ],
    "also": [],
    "bullets": [
-    "Mr. Vijay had invited the Chief Ministers of Karnataka, Andhra Pradesh, Telangana, Keralam, and Puducherry to participate in the inaugural ceremony of the festival on January 12.",
-    "Addressing journalists in Vellore, Mr. Shanmugam said that at a time when Tamil Nadu was facing a severe drought, the proposed festival, to be organised by the state government at a cost of around \u20b938 crore, would not bring joy to the general public.",
-    "The announcement of the festival has shocked the public rather than made them happy."
+    "India-US relations witnessed a turbulent 2026, marked by trade tensions, US tariffs, H-1B visa restrictions and anti-India rhetoric before President Donald Trump and Prime Minister Narendra Modi announced substantial progress on an interim trade agreement.",
+    "The breakthrough offered a reset in bilateral ties, with both countries targeting $500 billion in annual trade by 2030, despite lingering strategic differences and political challenges."
+   ],
+   "angle": ""
+  },
+  {
+   "source": "BusinessLine",
+   "title": "India eyes $85 trillion preferential market access as 8-9 trade pacts loom in 2027",
+   "link": "https://www.thehindubusinessline.com/economy/india-eyes-85-trillion-preferential-market-access-as-8-9-trade-pacts-loom-in-2027/article71864115.ece",
+   "when": "2026-12-28T11:37:42+05:30",
+   "desc": "Amid two wars disrupting trade, tariff uncertainty, and rising US\u2013China tensions, India pursued an active trade agenda in 2026\u2014seeking preferential access to developed markets, greater business certainty, and new opportunities for its goods, services, and skilled professionals.",
+   "score": 54.8,
+   "topics": [
+    "trade"
+   ],
+   "also": [],
+   "bullets": [
+    "The next challenge is to translate these negotiated concessions into actual export growth, investment and stronger participation in global supply chains.",
+    "Amid two wars disrupting trade, tariff uncertainty, and rising US\u2013China tensions, India pursued an active trade agenda in 2026\u2014seeking preferential access to developed markets, greater business certainty, and new opportunities for its goods, services, and skilled professionals.",
+    "With another 8-9 trade agreements expected to be concluded in 2027, Indian exporters could gain preferential access to markets accounting for a combined GDP of around USD 85 trillion."
    ],
    "angle": ""
   },
@@ -172,7 +539,7 @@
    "link": "https://www.thehindu.com/news/national/pm-modi-calls-on-states-to-tap-into-opportunities-from-recent-ftas/article71862677.ece",
    "when": "2026-12-27T23:12:17+05:30",
    "desc": "At Chief Secretaries\u2019 meet, PM Modi also emphasises need for a \u2018whole-of-government\u2019 and \u2018whole-of-society\u2019 approach to tackle drug abuse",
-   "score": 53.7,
+   "score": 49.8,
    "topics": [
     "trade"
    ],
@@ -180,96 +547,6 @@
    "bullets": [
     "The two-day conference was held on December 26 and 27 in New Delhi.",
     "At Chief Secretaries\u2019 meet, PM Modi also emphasises need for a \u2018whole-of-government\u2019 and \u2018whole-of-society\u2019 approach to tackle drug abuse"
-   ],
-   "angle": ""
-  },
-  {
-   "source": "Mint",
-   "title": "India's FTA outreach begins January 5: How exporters in Tamil Nadu, UP and Punjab can benefit",
-   "link": "https://www.livemint.com/economy/indias-fta-outreach-begins-january-5-how-exporters-in-tamil-nadu-up-and-punjab-can-benefit-11798387078052.html",
-   "when": "2026-12-27T22:53:10+05:30",
-   "desc": "India plans FTA workshops across major export hubs from January 5 to help businesses tap global markets and boost overseas sales.",
-   "score": 53.6,
-   "topics": [
-    "trade"
-   ],
-   "also": [],
-   "bullets": [
-    "India is preparing a nationwide push to help exporters turn the benefits of free trade agreements (FTAs) into actual overseas sales, as the government looks to ensure that lower tariffs and improved market access translate into stronger shipments.",
-    "The Commerce Department plans to launch a month-long outreach programme from January 5 to February 5, 2027, with workshops in major export centres, including Tirupur in Tamil Nadu, Bhadohi in Uttar Pradesh and Ludhiana in Punjab.",
-    "India plans FTA workshops across major export hubs from January 5 to help businesses tap global markets and boost overseas sales."
-   ],
-   "angle": ""
-  },
-  {
-   "source": "BusinessLine",
-   "title": "Textile Ministry eyes wider exporter base to achieve $100-billion target, leverage FTAs",
-   "link": "https://www.thehindubusinessline.com/economy/textile-ministry-eyes-wider-exporter-base-to-achieve-100-billion-target-leverage-ftas/article71862233.ece",
-   "when": "2026-12-27T19:50:51+05:30",
-   "desc": "Initiative targets existing, intermittent and new exporters, including startups; training modules, specific to countries, products, being created",
-   "score": 52.3,
-   "topics": [
-    "trade"
-   ],
-   "also": [],
-   "bullets": [
-    "With an eye on trebling India\u2019s textile and apparel exports to $100 billion by 2030, the Textiles Ministry is working on a strategy to expand the country\u2019s exporter base and help the industry capitalise on market access opportunities created by India\u2019s free trade agreements (FTAs), including those signed in 2026.",
-    "Initiative targets existing, intermittent and new exporters, including startups; training modules, specific to countries, products, being created",
-    "The move is parallel with the Commerce Department\u2019s outreach programme, expected to begin in January 2027, to improve utilisation of existing FTAs, focusing on export clusters."
-   ],
-   "angle": ""
-  },
-  {
-   "source": "BusinessLine",
-   "title": "India's exports may sustain growth momentum in FY27 as trade agreements widen market access: Govt",
-   "link": "https://www.thehindubusinessline.com/economy/indias-exports-may-sustain-growth-momentum-in-fy27-as-trade-agreements-widen-market-access-govt/article71861750.ece",
-   "when": "2026-12-27T18:33:45+05:30",
-   "desc": "India's total exports during April-November FY27 are estimated at $645.07 billion, registering a growth of 15.26% over $559.69 billion in the corresponding period of the previous year",
-   "score": 51.8,
-   "topics": [
-    "trade"
-   ],
-   "also": [],
-   "bullets": [
-    "India's exports are likely to sustain their growth momentum in the remaining months of FY27, supported by expanding market access through trade agreements, rising shipments of value-added products and measures to improve export financing and logistics, according to a press release.",
-    "India's total exports during April-November FY27 are estimated at $645.07 billion, registering a growth of 15.26% over $559.69 billion in the corresponding period of the previous year",
-    "Merchandise exports rose 20.47 per cent to $350.85 billion, while services exports increased 9.60 per cent to $294.21 billion during the eight-month period."
-   ],
-   "angle": ""
-  },
-  {
-   "source": "BusinessLine",
-   "title": "Indian government\u2019s move to curb FDI in tobacco sector may hurt 6 million growers: Industry sources",
-   "link": "https://www.thehindubusinessline.com/economy/agri-business/indian-governments-move-to-curb-fdi-in-tobacco-sector-may-hurt-6-million-growers-industry-sources/article71862202.ece",
-   "when": "2026-12-28T07:13:00+05:30",
-   "desc": "Andhra Pradesh MPs write to PMO, Commerce Ministry seekign further easing of FDI norms in the sector",
-   "score": 42.5,
-   "topics": [
-    "external"
-   ],
-   "also": [],
-   "bullets": [
-    "The Indian government\u2019s decision to tighten foreign direct investment (FDI) norms in the tobacco sector will likely hurt over 6 million dependent growers the most, according to industry sources.",
-    "Farmers are currently getting \u20b9260-270 a kg for tobacco, over 35 per cent lower compared with \u20b9400-420 in 2023-24.",
-    "No new cigarette industrial licence has been granted \u201con health grounds\u201d since 1999, and Press Note 2 of 2010 barred FDI in manufacture."
-   ],
-   "angle": ""
-  },
-  {
-   "source": "The Hindu",
-   "title": "Science unites a divided world, says Padma Shri awardee Thalappil Pradeep",
-   "link": "https://www.thehindu.com/news/national/andhra-pradesh/science-unites-a-divided-world-says-padma-shri-awardee-thalappil-pradeep/article71862598.ece",
-   "when": "2026-12-27T23:31:04+05:30",
-   "desc": "",
-   "score": 40.8,
-   "topics": [
-    "people"
-   ],
-   "also": [],
-   "bullets": [
-    "Emphasising the power of science to bring people together in an increasingly divided world, Padma Shri awardee and IIT Madras Institute Professor Thalappil Pradeep has called upon researchers to focus on addressing fundamental human needs such as clean water, food, housing and sustainable energy.",
-    "The conference brings together scientists, policymakers and researchers from leading institutions across the country, featuring 110 talks in eight parallel sessions.",
-    "Andhra Pradesh State Council of Higher Education Chairman S. Vijaya Bhaskara Rao linked interdisciplinary innovation to the State\u2019s Swarna Andhra 2047 vision."
    ],
    "angle": ""
   }
