@@ -1,5 +1,5 @@
 {
- "updated": "2027-01-02T10:29:26.240133+05:30",
+ "updated": "2027-01-02T18:02:34.313461+05:30",
  "items": [
   {
    "source": "BusinessLine",
@@ -7,7 +7,7 @@
    "link": "https://www.thehindubusinessline.com/economy/commerce-and-textiles-ministries-working-on-revamped-rodtep-after-scheme-expiry/article71881111.ece",
    "when": "2027-01-01T21:55:04+05:30",
    "desc": "Sources say focus on fair rates, simpler procedures and MSME support; allocation cut to \u20b910,000 crore for FY27 as exporters seek five-year extension",
-   "score": 114.1,
+   "score": 107.5,
    "topics": [
     "schemes"
    ],
@@ -27,7 +27,7 @@
    "link": "https://www.thehindubusinessline.com/economy/agri-business/beyond-msp-and-subsidies-making-indian-agriculture-genuinely-profitable/article71880305.ece",
    "when": "2027-01-02T09:04:42+05:30",
    "desc": "Moving Indian agriculture from temporary distress relief to sustainable profitability requires shifting funds from subsidies to irrigation, resilient seeds, FPOs, storage, and quality-assurance systems",
-   "score": 98.0,
+   "score": 92.8,
    "topics": [
     "budget",
     "agri"
@@ -46,7 +46,7 @@
    "link": "https://www.thehindubusinessline.com/economy/gst-mop-up-jumps-24-upi-hits-new-peak-auto-sales-send-mixed-signals/article71880827.ece",
    "when": "2027-01-01T21:57:21+05:30",
    "desc": "Strong consumption lifts tax revenues, while automobile dispatches and digital payment activity reflect sustained demand",
-   "score": 90.3,
+   "score": 85.1,
    "topics": [
     "budget",
     "digital"
@@ -65,7 +65,7 @@
    "link": "https://www.thehindubusinessline.com/money-and-banking/rbi-floating-rate-bond-coupon-stays-unchanged-at-805/article71880538.ece",
    "when": "2027-01-01T21:36:17+05:30",
    "desc": "The coupon rate is set at a spread of (+) 35 bps over the prevailing NSC rate",
-   "score": 79.4,
+   "score": 74.9,
    "topics": [
     "markets"
    ],
@@ -79,47 +79,11 @@
   },
   {
    "source": "The Hindu",
-   "title": "Rural employment guarantee raised from 125 to 175 days amid drought in Kodagu district of Karnataka",
-   "link": "https://www.thehindu.com/news/national/karnataka/rural-employment-guarantee-raised-from-125-to-175-days-amid-drought-in-kodagu-district-of-karnataka/article71881142.ece",
-   "when": "2027-01-02T09:19:21+05:30",
-   "desc": "Under the VB-G RAM G scheme, 375 types of work could be undertaken. Demand boxes had been placed at gram panchayat offices through which rural workers could submit requests for employment",
-   "score": 72.9,
-   "topics": [
-    "social"
-   ],
-   "also": [],
-   "bullets": [
-    "Rural families in Kodagu district in Karnataka will be provided up to 175 days of employment annually under the VB-G RAM G scheme to prevent migration and ensure livelihood opportunities in their native villages.",
-    "Karnataka Cabinet to discuss moving Supreme Court over drought relief: D.K. Shivakumar storyline 1 With the provision of 175 days of employment, an eligible beneficiary could earn up to \u20b966,850, which would be directly credited to their bank account, he said.",
-    "Demand boxes had been placed at gram panchayat offices through which rural workers could submit requests for employment"
-   ],
-   "angle": ""
-  },
-  {
-   "source": "The Hindu",
-   "title": "Karnataka government will act against private finance companies that harass farmers: Minister",
-   "link": "https://www.thehindu.com/news/national/karnataka/karnataka-government-will-act-against-private-finance-companies-that-harass-farmers-minister/article71880660.ece",
-   "when": "2027-01-02T09:25:02+05:30",
-   "desc": "PWD Minister Satish Jarkiholi said that the police have arrested some recovery agents",
-   "score": 71.0,
-   "topics": [
-    "agri"
-   ],
-   "also": [],
-   "bullets": [
-    "The State government will initiate strict measures against private finance companies that harass farmers, Minister Satish Jarkiholi said in Belagavi on Friday.",
-    "PWD Minister Satish Jarkiholi said that the police have arrested some recovery agents",
-    "The government views this very seriously."
-   ],
-   "angle": ""
-  },
-  {
-   "source": "The Hindu",
    "title": "Gross GST collections grew 24% to \u20b92.16 lakh crore in December",
    "link": "https://www.thehindu.com/business/Economy/gst-collections-december-data/article71879452.ece",
    "when": "2027-01-01T17:33:00+05:30",
    "desc": "While some tax experts said that revenue from imports outpacing domestic revenue was a concern, others said that domestic revenue itself showcases economic strength",
-   "score": 68.4,
+   "score": 64.3,
    "topics": [
     "budget"
    ],
@@ -132,48 +96,12 @@
    "angle": ""
   },
   {
-   "source": "The Hindu",
-   "title": "Farmers demand water release from Kuppanatham dam in Tiruvannamalai for standing crops",
-   "link": "https://www.thehindu.com/news/national/tamil-nadu/farmers-demand-water-release-from-kuppanatham-dam-in-tiruvannamalai-for-standing-crops/article71880268.ece",
-   "when": "2027-01-02T00:56:00+05:30",
-   "desc": "",
-   "score": 66.8,
-   "topics": [
-    "agri"
-   ],
-   "also": [],
-   "bullets": [
-    "Farmers have urged for the immediate release of water from Kuppanatham Dam across Cheyyar river near Chengam town in Tiruvannamalai on Friday to irrigate standing crops in the region.",
-    "Residents said that water was released from the dam in March 2026 for 28 days for irrigation.",
-    "Of the total storage capacity of 59.04 ft, the existing water level in the dam is 54.32 ft - over 80% of total water storage."
-   ],
-   "angle": ""
-  },
-  {
-   "source": "The Hindu",
-   "title": "Karnataka: Tomato prices plunge, farmers struggle to recover money invested for cultivation",
-   "link": "https://www.thehindu.com/news/national/karnataka/karnataka-tomato-prices-plunge-farmers-struggle-to-recover-money-invested-for-cultivation/article71880389.ece",
-   "when": "2027-01-02T00:54:35+05:30",
-   "desc": "While the wholesale price at most APMCs is \u20b915 per kg, APMCs in Kolar and Bengaluru South district recorded prices as low as \u20b96 and \u20b98 per kg, respectively, on Friday (January 1, 2027). Bangarpet APMC recorded \u20b910 per kg.",
-   "score": 66.7,
-   "topics": [
-    "agri"
-   ],
-   "also": [],
-   "bullets": [
-    "In the past few days, tomato prices in Karnataka have seen a sharp decline, especially at wholesale markets and Agricultural Produce Market Committees (APMCs) across the State.",
-    "While the wholesale price at most APMCs is \u20b915 per kg, APMCs in Kolar and Bengaluru South district recorded prices as low as \u20b96 and \u20b98 per kg, respectively, on Friday (January 1, 2027).",
-    "C.M.R. Srinath, tomato grower and exporter, said that the prices were relatively better a month ago when tomatoes were selling for \u20b920 to \u20b925 per kg in wholesale markets."
-   ],
-   "angle": ""
-  },
-  {
    "source": "BusinessLine",
    "title": "Telangana targets alternative crops on 10 lakh acres this rabi",
    "link": "https://www.thehindubusinessline.com/economy/agri-business/telangana-targets-alternative-crops-on-10-lakh-acres-this-rabi/article71880448.ece",
    "when": "2027-01-01T20:10:36+05:30",
    "desc": "\u20b91,347-crore package offers subsidy on seeds, drip irrigation",
-   "score": 64.4,
+   "score": 60.6,
    "topics": [
     "agri"
    ],
@@ -186,12 +114,48 @@
    "angle": ""
   },
   {
+   "source": "The Hindu",
+   "title": "Keralam calendar row: CPI(M) says Ayodhya inclusion reflects CM\u2019s \u2018Sangh Parivar leanings\u2019",
+   "link": "https://www.thehindu.com/news/national/kerala/keralam-calendar-row-cpim-says-ayodhya-inclusion-reflects-cms-sangh-parivar-leanings/article71883026.ece",
+   "when": "2027-01-02T15:12:39+05:30",
+   "desc": "CPI(M) State secretary M.V. Govindan says the official calendar was printed after being cross-checked by General Administration Department, the Chief Minister himself and officials in CMO",
+   "score": 59.4,
+   "topics": [
+    "prices"
+   ],
+   "also": [],
+   "bullets": [
+    "Mr. Govindan said Keralam would put up a united front to resist the Sangh Parivar\u2019s attempts to extend its influence in the State.",
+    "Mr. Govindan said Mr. Satheesan had openly made his position clear on the government-party coordination committee, which the Congress High Command had insisted should hold its first meeting before January 15.",
+    "Points to infighting He said infighting in the Congress was now threatening to bring the government\u2019s administrative functioning to a standstill."
+   ],
+   "angle": ""
+  },
+  {
+   "source": "Mint",
+   "title": "India\u2019s defence exports jump 63% to record \u20b938,424 crore in FY2026; 80 countries covered: What drove the surge?",
+   "link": "https://www.livemint.com/economy/indias-defence-exports-jump-63-to-record-38-424-crore-in-fy2026-80-countries-covered-what-drove-the-surge-11798885671101.html",
+   "when": "2027-01-02T17:42:12+05:30",
+   "desc": "India\u2019s defence exports surged 62.66% to a record \u20b938,424 crore in FY26, reaching over 80 countries. Domestic production rose 15.6% to \u20b91.78 lakh crore, with private firms contributing 45.16% of exports amid a record \u20b97.85 lakh crore defence budget.",
+   "score": 58.1,
+   "topics": [
+    "trade"
+   ],
+   "also": [],
+   "bullets": [
+    "India's defence exports jumped 62.66% to an all-time high of \u20b938,424 crore in FY 2025\u201326, as the country expanded its manufacturing capabilities and strengthened its presence in international defence markets.",
+    "Domestic production rose 15.6% to \u20b91.78 lakh crore, with private firms contributing 45.16% of exports amid a record \u20b97.85 lakh crore defence budget.",
+    "According to the Ministry of Defence's Year-End Review 2026, released on December 31, exports increased by \u20b914,802 crore from \u20b923,622 crore in FY25."
+   ],
+   "angle": ""
+  },
+  {
    "source": "BusinessLine",
    "title": "UPI transactions hit record high of \u20b932.4 lakh crore in Dec",
    "link": "https://www.thehindubusinessline.com/money-and-banking/upi-transactions-hit-record-high-of-324-lakh-crore-in-dec/article71879270.ece",
    "when": "2027-01-01T11:51:40+05:30",
    "desc": "Transaction volume too hit a new high of 25.85 billion in December, compared to the previous high of 25.47 billion in October",
-   "score": 60.3,
+   "score": 56.5,
    "topics": [
     "digital"
    ],
@@ -206,12 +170,48 @@
    "angle": ""
   },
   {
+   "source": "Economic Times",
+   "title": "After India-EU FTA signing, focus shifts to investment pact and rules for investors",
+   "link": "https://economictimes.indiatimes.com/news/economy/foreign-trade/after-india-eu-fta-signing-focus-shifts-to-investment-pact-and-rules-for-investors/articleshow/137242024.cms",
+   "when": "2027-01-02T12:43:42+05:30",
+   "desc": "Attention is shifting to a separate investment protection pact and the domestic rules foreign investors face in India, including in the tobacco sector.",
+   "score": 56.1,
+   "topics": [
+    "trade"
+   ],
+   "also": [],
+   "bullets": [
+    "New Delhi: With the India-European Union Free Trade Agreement (FTA) signed on December 16, attention is shifting to a separate investment protection pact and the domestic rules foreign investors face in India, including in the tobacco sector.Tobacco was kept out of the FTA's tariff concessions by both sides.",
+    "On December 22, the Commerce Department notified the Tobacco Board (Amendment) Rules, 2026, replacing annual registrations with a three-calendar-year validity period for specified processors, manufacturers, exporters, dealers, packers, and auctioneers, alongside revised fees and updated forms.",
+    "Christina Kaul, a partner at Brussels-based Trade-Up Consulting, wrote in EU Reporter that tobacco, retrospective tax, and laptop imports were areas where investors had faced abrupt policy changes."
+   ],
+   "angle": ""
+  },
+  {
+   "source": "The Hindu",
+   "title": "India's trade deals mean markets abroad, jobs at home: PM Modi",
+   "link": "https://www.thehindu.com/news/national/indias-trade-deals-mean-markets-abroad-jobs-at-home-pm-modi/article71882824.ece",
+   "when": "2027-01-02T12:22:57+05:30",
+   "desc": "The Prime Minister disbursed employment incentives worth around \u20b93,900 crore under the Pradhan Mantri Viksit Bharat Rozgar Yojana (PM-VBRY)",
+   "score": 56.0,
+   "topics": [
+    "trade"
+   ],
+   "also": [],
+   "bullets": [
+    "Prime Minister Narendra Modi on Saturday (January 2, 2027) said India's recent trade agreements would open up markets abroad and create jobs at home, as he highlighted the country's economic growth while distributing more than 71,000 appointment letters at the 21st Rozgar Mela.",
+    "\u2018GCCs drive one-third of tech jobs as India\u2019s workforce grows 4.3%\u2019 \u2018GCCs drive one-third of tech jobs as India\u2019s workforce grows 4.3%\u2019 Although IT Services sector accounted for 56.0% of the workforce and added 120,000 professionals in CY2026, the hiring volumes were 14.3% lower against FY2025.",
+    "The Prime Minister disbursed employment incentives worth around \u20b93,900 crore under the Pradhan Mantri Viksit Bharat Rozgar Yojana (PM-VBRY)"
+   ],
+   "angle": ""
+  },
+  {
    "source": "Mint",
    "title": "Imported Scotch whisky, vodka, & gin to cost less? India slashes duties on UK liquor as Phase 2 of trade deal kicks in",
    "link": "https://www.livemint.com/economy/imported-scotch-whisky-vodka-gin-to-cost-less-india-slashes-duties-on-uk-liquor-as-phase-2-of-trade-deal-kicks-in-11798823831043.html",
    "when": "2027-01-01T23:33:46+05:30",
    "desc": "The December 30 notification, carrying the subject line \u201cImplementing the second tranche of concessions under India-UK CETA\u201d, replaces three tariff tables covering general goods, alcoholic beverages, and automobiles.",
-   "score": 53.8,
+   "score": 50.8,
    "topics": [
     "trade"
    ],
@@ -227,7 +227,7 @@
    "link": "https://www.thehindubusinessline.com/economy/cotton-import-duty-waiver-extension-a-new-year-gift-for-textile-industry-offers-relief-ahead-of-ftas/article71878931.ece",
    "when": "2027-01-01T17:21:50+05:30",
    "desc": "Industry groups say the extension will ease sourcing pressures as estimated 2026-27 cotton consumption exceeds production by more than 105 lakh bales",
-   "score": 51.3,
+   "score": 48.3,
    "topics": [
     "trade"
    ],
@@ -245,7 +245,7 @@
    "link": "https://www.thehindubusinessline.com/economy/indias-growth-seen-moderating-to-7-in-2027-inflation-may-ease-to-45-5/article71878868.ece",
    "when": "2027-01-01T08:39:20+05:30",
    "desc": "The outlook will hinge on easing external pressures, stronger private investment, foreign capital inflows and improved weather conditions, the report said",
-   "score": 49.7,
+   "score": 46.6,
    "topics": [
     "prices"
    ],
@@ -263,7 +263,7 @@
    "link": "https://www.thehindubusinessline.com/economy/prime-ministers-of-ireland-armenia-among-global-leaders-expected-at-vibrant-gujarat-summit-2027/article71882651.ece",
    "when": "2027-01-02T10:26:21+05:30",
    "desc": "Prime Minister Narendra Modi is expected to inaugurate the event on January 10",
-   "score": 40.9,
+   "score": 38.7,
    "topics": [
     "world"
    ],
@@ -281,7 +281,7 @@
    "link": "https://www.thehindu.com/business/Economy/indias-forex-kitty-jumps-156-bn-to-70243-bn/article71880456.ece",
    "when": "2027-01-01T19:30:05+05:30",
    "desc": "The reserves touched an all-time high of $785.706 billion during the week ended September 4, 2026",
-   "score": 39.0,
+   "score": 36.7,
    "topics": [
     "external"
    ],
@@ -299,7 +299,7 @@
    "link": "https://www.thehindubusinessline.com/money-and-banking/2026-foreign-capital-floods-indian-lenders-liquidity-and-cyber-risks-test-2027/article71880024.ece",
    "when": "2027-01-01T18:41:26+05:30",
    "desc": "The central bank also expanded acquisition financing for corporates, eased oversight for large NBFCs, and introduced new consumer-protection rules",
-   "score": 36.4,
+   "score": 34.2,
    "topics": [
     "liquidity"
    ],
@@ -317,7 +317,7 @@
    "link": "https://www.thehindubusinessline.com/economy/agri-business/new-delhi-to-host-2-day-global-spice-summit-from-february-3/article71879425.ece",
    "when": "2027-01-01T12:53:30+05:30",
    "desc": "Over 400 leading stakeholders from across the spice value chain will discuss the sector\u2019s emerging opportunities and challenges",
-   "score": 34.7,
+   "score": 32.6,
    "topics": [
     "world"
    ],
@@ -335,7 +335,7 @@
    "link": "https://www.thehindu.com/sci-tech/science/isro-invites-proposals-to-study-data-from-xposat-mission/article71879459.ece",
    "when": "2027-01-01T14:31:49+05:30",
    "desc": "60% of total observing time is open to Indian scientists and researchers residing and working at institutes, universities and colleges in India",
-   "score": 31.4,
+   "score": 29.5,
    "topics": [
     "science"
    ],
